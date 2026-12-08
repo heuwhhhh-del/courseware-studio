@@ -1,0 +1,455 @@
+{
+  "id": "cobot-7x4",
+  "title": "Cobot basics: 7 weeks, 1 day a week, 4 hours a day",
+  "weeks_total": 7,
+  "minutes_per_day": 240,
+  "default_level": 3,
+  "notes": "Weeks 1-6 are lessons, week 7 is the 240-minute exam (Track 2, 2.4). Every lesson day starts with a 15-minute recap and ends with 15 minutes of safe shutdown and cleanup. Homework max 30 minutes a week. Work in pairs on a station rotation: while one pair uses the robot, the other pairs do the matching worksheet or simulation, so every student gets hands-on robot time. Reviewed by ChatGPT on 23 Nov 2026.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Working safely, switching on and off, moving by hand",
+      "goals": [
+        "Works safely: workspace check, emergency stop, startup and shutdown",
+        "Moves the cobot per joint (J1-J6) and along X, Y and Z"
+      ],
+      "track1_refs": [
+        "1.2 components",
+        "1.2 safety and the four collaboration modes",
+        "1.2 J1-J6, X/Y/Z, TCP",
+        "1.3 jogging and hand guiding",
+        "1.4 startup and shutdown procedure"
+      ],
+      "practice_bank": [
+        "Guided risk check of the workstation",
+        "Switch on and off safely",
+        "Explore each joint J1-J6 on its own",
+        "Cartesian jogging along X, Y, Z",
+        "Hand guide the arm to a table mark",
+        "Save waypoints with a pointer pin"
+      ],
+      "theory_domains": [
+        1,
+        2,
+        3
+      ],
+      "schedule": [
+        {
+          "min": 15,
+          "part": "Start: show the end goal of the course, workshop safety rules"
+        },
+        {
+          "min": 40,
+          "part": "Theory: what a cobot is, its parts, the four collaboration modes, emergency stop vs Protective Stop"
+        },
+        {
+          "min": 60,
+          "part": "Practice: startup, jog J1-J6, jog X/Y/Z"
+        },
+        {
+          "min": 15,
+          "part": "Break"
+        },
+        {
+          "min": 60,
+          "part": "Practice: hand guiding, saving waypoints"
+        },
+        {
+          "min": 35,
+          "part": "Guided risk check of the workstation, then a short check (5 questions)"
+        },
+        {
+          "min": 15,
+          "part": "Safe shutdown and cleanup"
+        }
+      ],
+      "templates": [
+        "A"
+      ],
+      "default_materials": [
+        "information_sheet",
+        "worked_example",
+        "slides",
+        "lesson_plan"
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Positions and motion: Move Joint, Move Line, Move Circle",
+      "goals": [
+        "Chooses the right motion (Move Joint, Move Line, Move Circle)",
+        "Builds a movement track with waypoints and blending",
+        "Sets and checks the TCP and changes tool orientation (Rx, Ry, Rz)"
+      ],
+      "track1_refs": [
+        "1.2 TCP and payload",
+        "1.3 Move Joint, Move Line, Move Circle",
+        "1.3 speed, acceleration, blending, singularity"
+      ],
+      "practice_bank": [
+        "Draw a straight line with Move Line",
+        "Trace a square as a movement track",
+        "Draw a circle with Move Circle",
+        "Combine fast Move Joint with precise Move Line and smooth it with blending",
+        "Set the TCP for the pen and check it",
+        "Change the tool orientation with Rx, Ry and Rz (guided)"
+      ],
+      "theory_domains": [
+        3,
+        4
+      ],
+      "schedule": [
+        {
+          "min": 15,
+          "part": "Recap of week 1"
+        },
+        {
+          "min": 40,
+          "part": "Theory: TCP, mounting the pen, three motion types, blending"
+        },
+        {
+          "min": 60,
+          "part": "Practice: draw a line, a square and a circle with the pen (one combined drill)"
+        },
+        {
+          "min": 15,
+          "part": "Break"
+        },
+        {
+          "min": 75,
+          "part": "Practice: TCP setup and check, Rx/Ry/Rz orientation, Move Joint + Move Line with blending"
+        },
+        {
+          "min": 20,
+          "part": "Review and homework"
+        },
+        {
+          "min": 15,
+          "part": "Shutdown and cleanup"
+        }
+      ],
+      "templates": [
+        "A",
+        "B"
+      ],
+      "default_materials": [
+        "information_sheet",
+        "practical_assignment",
+        "slides",
+        "lesson_plan"
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Gripping: pick and place, loops, stacking",
+      "goals": [
+        "Runs a pick-and-place cycle with approach and retreat points",
+        "Uses a loop and a Z offset to stack"
+      ],
+      "track1_refs": [
+        "1.3 pick-and-place movement track",
+        "1.3 gripper types",
+        "1.3 stacking in Z",
+        "1.3 Repeat/Loop"
+      ],
+      "practice_bank": [
+        "Single pick and place",
+        "Move parts to several drop-off points with approach/retreat",
+        "Counted stacking task: loop with a counter variable and a Z offset",
+        "Use simple Grip and Release subroutines (given)"
+      ],
+      "theory_domains": [
+        4,
+        5
+      ],
+      "schedule": [
+        {
+          "min": 15,
+          "part": "Recap of week 2"
+        },
+        {
+          "min": 35,
+          "part": "Theory: gripper types, pick-and-place track, blending off at the pick point"
+        },
+        {
+          "min": 80,
+          "part": "Practice: pick and place with approach and retreat"
+        },
+        {
+          "min": 15,
+          "part": "Break"
+        },
+        {
+          "min": 60,
+          "part": "Practice: counted stacking with a loop, a variable and a Z offset, using given Grip/Release subroutines"
+        },
+        {
+          "min": 20,
+          "part": "Review"
+        },
+        {
+          "min": 15,
+          "part": "Shutdown and cleanup"
+        }
+      ],
+      "templates": [
+        "A",
+        "B"
+      ],
+      "default_materials": [
+        "worked_example",
+        "practical_assignment",
+        "slides",
+        "lesson_plan"
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Patterns and frames: crate filling, palletizing, Base/Tool/User frame",
+      "goals": [
+        "Fills a crate in rows and columns (X/Y) and palletizes in layers",
+        "Explains when to use the Base, Tool or User frame"
+      ],
+      "track1_refs": [
+        "1.2 Base, Tool, User frame",
+        "1.3 crate filling and palletizing",
+        "1.3 singularity"
+      ],
+      "practice_bank": [
+        "Fill a crate with twelve bottles in rows and columns (required)",
+        "Multi-layer palletizing in X/Y/Z",
+        "Define and save a User frame on the angled fixture",
+        "Pin into an angled hole (Tool frame)",
+        "Reach behind an obstacle and avoid singularity"
+      ],
+      "theory_domains": [
+        3,
+        4,
+        5
+      ],
+      "schedule": [
+        {
+          "min": 15,
+          "part": "Recap of week 3"
+        },
+        {
+          "min": 40,
+          "part": "Theory: frames, rows and columns, layers"
+        },
+        {
+          "min": 75,
+          "part": "Practice: crate filling in rows and columns (required for everyone)"
+        },
+        {
+          "min": 15,
+          "part": "Break"
+        },
+        {
+          "min": 60,
+          "part": "Practice: define and save a User frame on the angled fixture, then palletize in layers"
+        },
+        {
+          "min": 20,
+          "part": "Group talk: robots and work (ethics), separate from the practice blocks"
+        },
+        {
+          "min": 15,
+          "part": "Shutdown and cleanup"
+        }
+      ],
+      "templates": [
+        "B"
+      ],
+      "default_materials": [
+        "practical_assignment",
+        "case_study",
+        "slides",
+        "lesson_plan"
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Inputs and outputs: buttons, sensors, lamp, if/else",
+      "goals": [
+        "Starts and pauses a task with a push button (Input + If)",
+        "Switches an output and waits for a sensor signal (Wait)",
+        "Builds a tidy program with subroutines and clear names"
+      ],
+      "track1_refs": [
+        "1.3 24V DC I/O, digital and analog",
+        "1.3 Flange I/O and Controller I/O",
+        "1.3 six programming building blocks",
+        "1.3 program structure and craftsmanship",
+        "1.4 live I/O monitor"
+      ],
+      "practice_bank": [
+        "Integrated task: crate-ready, start, pause and crate-swap buttons with a 'done' lamp",
+        "Sensor sorting: Wait, then If/Else, then Repeat",
+        "Short analog I/O demonstration (teacher)",
+        "Students build and name their own Grip/Release subroutines",
+        "Clean up messy code"
+      ],
+      "theory_domains": [
+        5,
+        6
+      ],
+      "schedule": [
+        {
+          "min": 15,
+          "part": "Recap of week 4"
+        },
+        {
+          "min": 40,
+          "part": "Theory: input vs output, 24V DC, Wait, If/Else, subroutines"
+        },
+        {
+          "min": 75,
+          "part": "Practice: integrated I/O task with start/pause/crate-swap buttons and a 'done' lamp"
+        },
+        {
+          "min": 15,
+          "part": "Break"
+        },
+        {
+          "min": 60,
+          "part": "Practice: sensor sorting (Wait, If/Else, Repeat), own subroutines, short analog I/O demo"
+        },
+        {
+          "min": 20,
+          "part": "Review"
+        },
+        {
+          "min": 15,
+          "part": "Shutdown and cleanup"
+        }
+      ],
+      "templates": [
+        "A",
+        "B"
+      ],
+      "default_materials": [
+        "information_sheet",
+        "practical_assignment",
+        "slides",
+        "lesson_plan"
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Troubleshooting, integration and practice exam",
+      "goals": [
+        "Finds and fixes a fault step by step",
+        "Tends a machine with handshaking",
+        "Practises the exam format"
+      ],
+      "track1_refs": [
+        "1.3 causes of stops",
+        "1.3 fixed troubleshooting order",
+        "1.3 machine tending and handshaking",
+        "1.2 payload and Center of Gravity"
+      ],
+      "practice_bank": [
+        "Troubleshooting drills from the four fault classes (hardware/I/O, setup/calibration, motion/safety, program logic), faults prepared by the teacher",
+        "Calibrate a heavy workpiece (payload)",
+        "Speed reduction with safety zones: teacher demo only, students do not change safety settings",
+        "Bounded machine-tending task with handshaking on a prepared program"
+      ],
+      "theory_domains": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "schedule": [
+        {
+          "min": 15,
+          "part": "Recap and exam explanation"
+        },
+        {
+          "min": 30,
+          "part": "Theory: stops, error messages, I/O monitor, handshaking"
+        },
+        {
+          "min": 60,
+          "part": "Practice: four fault drills, one per fault class, prepared by the teacher"
+        },
+        {
+          "min": 15,
+          "part": "Break"
+        },
+        {
+          "min": 70,
+          "part": "Practice exam: prepared, bounded machine-tending and improvement task (handshaking, safe Move Line in and out)"
+        },
+        {
+          "min": 35,
+          "part": "Practice theory (10 questions) and feedback"
+        },
+        {
+          "min": 15,
+          "part": "Shutdown and cleanup"
+        }
+      ],
+      "templates": [
+        "C",
+        "D"
+      ],
+      "default_materials": [
+        "troubleshooting",
+        "practice_exam",
+        "slides",
+        "lesson_plan"
+      ],
+      "notes": "Code translation (DRL/Python) and a second cobot brand are extension topics only, not taught or tested in this 7-week course."
+    },
+    {
+      "week": 7,
+      "title": "Exam (240 minutes)",
+      "goals": [
+        "Shows all final qualifications at NLQF 3 (or 4)"
+      ],
+      "track1_refs": [
+        "all sections"
+      ],
+      "practice_bank": [],
+      "theory_domains": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "schedule": [
+        {
+          "min": 25,
+          "part": "Exam component 1: theory"
+        },
+        {
+          "min": 25,
+          "part": "Exam component 2: find the fault"
+        },
+        {
+          "min": 10,
+          "part": "Transitions and equipment reset"
+        },
+        {
+          "min": 180,
+          "part": "Exam component 3: practical case (one of seven case profiles), with preparation, demonstration and oral explanation"
+        }
+      ],
+      "templates": [
+        "C",
+        "D"
+      ],
+      "default_materials": [
+        "exam_theory",
+        "exam_troubleshooting",
+        "exam_case",
+        "rubric"
+      ]
+    }
+  ]
+}

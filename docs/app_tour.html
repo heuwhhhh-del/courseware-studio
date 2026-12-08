@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courseware Studio tour</title>
+<style>
+  :root { --navy: #1B2A4A; --blue: #0093d0; --tip: #EAE7E6; --safety: #C0392B; --ink: #1d2433; --muted: #5b6475; --bg: #f5f6f8; --card: #fff; --line: #dde1e7; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink: #e6ebf3; --muted: #9aa6b8; --bg: #0f1626; --card: #172238; --line: #2a3a5c; --tip: #24324f; --navy: #cfe0ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Arial, Helvetica, sans-serif; }
+  header { background: #1B2A4A; color: #fff; padding: 40px 16px 32px; }
+  header .in, main { max-width: 1000px; margin: 0 auto; }
+  header h1 { margin: 0 0 8px; font-size: 2rem; }
+  header p { margin: 0; max-width: 680px; color: #d5deec; }
+  nav { max-width: 1000px; margin: 20px auto 0; padding: 0 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav a { color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; font-size: .88rem; text-decoration: none; }
+  nav a:hover { border-color: var(--blue); color: var(--blue); }
+  main { padding: 8px 16px 60px; }
+  section { margin-top: 44px; }
+  h2 { color: var(--navy); font-size: 1.45rem; margin: 0 0 6px; }
+  .lead { margin: 0 0 14px; color: var(--muted); }
+  figure { margin: 0 0 14px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  figure img { display: block; width: 100%; height: auto; }
+  figure.tall { max-height: 900px; overflow-y: auto; }
+  figcaption { font-size: .85rem; color: var(--muted); padding: 8px 12px; border-top: 1px solid var(--line); }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 4px 0; }
+  .tip { background: var(--tip); border-left: 5px solid #8a8580; padding: 10px 14px; border-radius: 6px; margin-top: 12px; font-size: .95rem; }
+  .safety { background: #fbeceb; color: #5a1a14; border-left: 5px solid var(--safety); padding: 10px 14px; border-radius: 6px; margin-top: 12px; font-size: .95rem; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 720px) { .two { grid-template-columns: 1fr; } header h1 { font-size: 1.6rem; } }
+  footer { max-width: 1000px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Courseware Studio: a tour</h1>
+  <p>The local web app that makes teaching materials for the SMEOT cobot course (MBO level 3). This page shows each part of the app with a screenshot and what it can do. Screenshots taken on 24 November 2026.</p>
+</div></header>
+
+<nav aria-label="Parts of the app">
+  <a href="#landing">Start page</a><a href="#home">Home</a><a href="#studio">Studio</a><a href="#search">Search</a><a href="#calendar">Calendar</a><a href="#games">Games</a><a href="#library">Library</a><a href="#memory">Memory</a><a href="#settings">Settings</a><a href="#jr">SMEOT JR</a><a href="#extra">Dark mode and voice</a>
+</nav>
+
+<main>
+<section id="landing">
+  <h2>Start page</h2>
+  <p class="lead">The first screen when the app opens.</p>
+  <figure><img src="tour/01_landing.jpg" alt="Start page with the headline Cobot lessons, made on Monday, taught on Tuesday, a photo of the real SMEOT cobot cell and a small Move Joint and Move Line drawing" loading="lazy"><figcaption>Start page with a photo of the real SMEOT cell</figcaption></figure>
+  <ul>
+    <li>Says in one line what the app is for, with a photo of the real cobot cell at SMEOT Hengelo.</li>
+    <li>A small moving drawing shows the difference between Move Joint (curved path) and Move Line (straight path).</li>
+    <li>Short facts: 7 lesson weeks, 4 hours per lesson day, NLQF level 3.</li>
+    <li>Buttons go straight to making a lesson or playing the quiz. The 7 weeks and the games are also shown further down the page.</li>
+  </ul>
+</section>
+
+<section id="home">
+  <h2>Home</h2>
+  <p class="lead">The dashboard: where the course stands, in clickable charts. Scroll inside the picture to see the whole page.</p>
+  <figure class="tall"><img src="tour/02_home.jpg" alt="Home dashboard with lesson day plan chart, deadline countdown, course coverage grid, donut chart, quality chart and next up list" loading="lazy"><figcaption>Home dashboard (full page)</figcaption></figure>
+  <ul>
+    <li><b>Lesson day plan:</b> one bar per week, split into theory, practice, safety, checks and breaks. Click a week to see its blocks with minutes, its goals and a "Make a lesson for week N" button.</li>
+    <li><b>Next deadline:</b> a ring that counts down the days to the next deadline from the calendar. It turns amber in the last three days.</li>
+    <li><b>Course coverage:</b> a grid of weeks and material types that shows what is made already. Click an empty cell to open the Studio with that week and material already picked.</li>
+    <li><b>Made so far:</b> a donut chart per material type. Click a slice to open the Library filtered to that type.</li>
+    <li><b>Quality over time:</b> the AI score of every material as a line, with the average.</li>
+    <li><b>Next up:</b> the next calendar items, plus a dot that shows whether the AI is ready.</li>
+    <li><b>Buttons at the top:</b> Celebrate, Muchas gracias (SMEOT JR celebrates), Share data pool on WhatsApp, and Make a lesson.</li>
+  </ul>
+</section>
+
+<section id="studio">
+  <h2>Studio</h2>
+  <p class="lead">Where the teaching materials are made.</p>
+  <div class="two">
+    <figure><img src="tour/03_studio.jpg" alt="Studio form with week buttons, material types, content options and toggles" loading="lazy"><figcaption>Choose a week, a material and options</figcaption></figure>
+    <figure><img src="tour/04_studio_result.jpg" alt="Studio with a finished lesson plan in the preview panel" loading="lazy"><figcaption>A finished lesson plan in the preview</figcaption></figure>
+  </div>
+  <ul>
+    <li><b>Pick a week (1 to 7) and a material:</b> lesson plan, information sheet, worked example, practical assignment, case study, troubleshooting challenge, sign-off sheet, practice exam, the three exam parts, self-marking quiz or presentation.</li>
+    <li><b>Content options:</b> level (NLQF 3), language, how detailed, which machine, and an "Extra request" box for your own wishes. The extra request box has a mic.</li>
+    <li><b>Toggles:</b> Best of several (writes more than one version and keeps the clearest), extra support and challenge, a word list in English and Dutch, web research, the real SMEOT setup, and illustrations.</li>
+    <li><b>Checks:</b> every material is checked against the Track 1 manual and written in simple English. Facts a teacher must check get a yellow marker.</li>
+    <li><b>Export:</b> Word, PowerPoint, or an interactive digital notebook for students (tick-off steps, notes boxes, quiz answers to click, print to PDF).</li>
+    <li><b>Rate it:</b> give stars and a comment. The app learns your style from this.</li>
+  </ul>
+  <div class="safety"><b>Safety:</b> the AI never makes up robot settings or safety values. Those always come from Track 1 or the manual, and safety steps can never be weakened.</div>
+</section>
+
+<section id="search">
+  <h2>Search</h2>
+  <p class="lead">Find sources without leaving the app.</p>
+  <figure><img src="tour/05_search.jpg" alt="Search results for cobot safety ISO 10218 with an AI answer panel on the right" loading="lazy"><figcaption>Results for "cobot safety ISO 10218" with the AI answer</figcaption></figure>
+  <ul>
+    <li>Tabs for the whole web, YouTube, Reddit, GitHub, Wikipedia, news, Scholar (sources for APA 7) and images.</li>
+    <li>An AI answer on the right sums up the results in simple words, with links to the sources it used.</li>
+    <li>The search box has a mic: say the search and it runs straight away.</li>
+  </ul>
+</section>
+
+<section id="calendar">
+  <h2>Calendar</h2>
+  <p class="lead">Lesson days, deadlines and your own events.</p>
+  <figure><img src="tour/06_calendar.jpg" alt="Month calendar for November 2026 with the midterm upload and midterm presentation, and a course timeline on the right" loading="lazy"><figcaption>November 2026 with the course timeline</figcaption></figure>
+  <ul>
+    <li>Month view with lessons, deadlines and exams in different colours. Today is marked.</li>
+    <li>Click a day to add an event, or click an event to change or delete it. The notes box has a mic.</li>
+    <li><b>Course timeline:</b> set the date of week 1 and press "Move all lesson days" to shift every lesson day at once.</li>
+    <li>The next deadline from here feeds the countdown ring on Home.</li>
+  </ul>
+</section>
+
+<section id="games">
+  <h2>Games</h2>
+  <p class="lead">Two games for practice in class, with 3D art made in Blender.</p>
+  <figure><img src="tour/07_games.jpg" alt="Games page with two cards: Cobot Runner and Live quiz" loading="lazy"><figcaption>Pick a game</figcaption></figure>
+  <div class="two">
+    <figure><img src="tour/08_quiz.jpg" alt="Live quiz question asking which part runs the program, with four coloured answers and a timer" loading="lazy"><figcaption>Live quiz on the beamer</figcaption></figure>
+    <figure><img src="tour/08b_runner.jpg" alt="Cobot Runner start screen with a 3D cobot arm in a workshop" loading="lazy"><figcaption>Cobot Runner start screen</figcaption></figure>
+  </div>
+  <ul>
+    <li><b>Live quiz:</b> for the whole class on one screen. Four coloured answers, a timer, points for speed, and a podium at the end. The questions come from the course and the exam.</li>
+    <li><b>Cobot Runner:</b> run through the workshop, switch lanes to the gate with the right answer, jump over boxes and grab bolts for points. Works with arrow keys or by swiping.</li>
+    <li>After each answer a short explanation shows why it is right or wrong.</li>
+  </ul>
+</section>
+
+<section id="library">
+  <h2>Library</h2>
+  <p class="lead">Everything the Studio made, ready to reuse.</p>
+  <div class="two">
+    <figure><img src="tour/09_library.jpg" alt="Library list with filters and cards that have Open, Edit, Fix with AI and Delete buttons" loading="lazy"><figcaption>Saved materials with filters</figcaption></figure>
+    <figure><img src="tour/10_library_edit.jpg" alt="Edit window with the Fix with AI box, quick fix chips, the text editor and a live preview" loading="lazy"><figcaption>Edit and Fix with AI</figcaption></figure>
+  </div>
+  <ul>
+    <li>Filter by title, week and material type. Each card shows tags, the date and the AI score.</li>
+    <li><b>Open:</b> loads the material back into the Studio to export, rate or play it.</li>
+    <li><b>Edit:</b> change the text yourself with a live preview next to it. Saved changes get an "edited" tag, and the app learns your style from them.</li>
+    <li><b>Fix with AI:</b> type what should change (the box has a mic) or click a quick fix, such as "Make it simpler" or "Add a check after every step". Facts and safety steps stay. Nothing is saved until you click Save, and Undo puts the old text back.</li>
+    <li><b>Delete:</b> needs a second click to confirm.</li>
+  </ul>
+</section>
+
+<section id="memory">
+  <h2>Memory</h2>
+  <p class="lead">The style lessons the app has learned.</p>
+  <figure><img src="tour/11_memory.jpg" alt="Memory page with a list of learned style lessons and a stats panel" loading="lazy"><figcaption>Learned lessons and stats</figcaption></figure>
+  <ul>
+    <li>A list of style rules learned from ratings, teacher edits and the AI judge, for example "Use shorter sentences" or "Add a check after each step".</li>
+    <li>Delete a rule you do not want, or add your own rule (this box has a mic too).</li>
+    <li>Stats show how many materials were made, how much feedback was given and when the app learns next.</li>
+  </ul>
+  <div class="tip"><b>Tip:</b> the memory only holds style. Facts and safety values never come from here. They always come from Track 1.</div>
+</section>
+
+<section id="settings">
+  <h2>Settings</h2>
+  <p class="lead">How the AI is doing and how it learns.</p>
+  <figure><img src="tour/12_settings.jpg" alt="Settings page with AI status, scored materials, style examples kept and learning bars per material" loading="lazy"><figcaption>AI status and the learning board</figcaption></figure>
+  <ul>
+    <li>Shows whether the AI is ready, how many materials it has scored, and how many top examples it keeps as style examples.</li>
+    <li>"How the AI is learning" shows the average score per material type.</li>
+    <li>"Check for updates" looks for newer AI models. The technical details for the admin are folded away.</li>
+  </ul>
+</section>
+
+<section id="jr">
+  <h2>SMEOT JR, the helper</h2>
+  <p class="lead">The pixel robot in the corner.</p>
+  <div class="two">
+    <figure><img src="tour/13_jr_chat.jpg" alt="SMEOT JR chat window answering the difference between Move Joint and Move Line" loading="lazy"><figcaption>The chat gives a clear, formal answer</figcaption></figure>
+    <figure><img src="tour/14_celebrate.jpg" alt="SMEOT JR jumping up in a siuuu pose with confetti and a speech bubble" loading="lazy"><figcaption>The Celebrate moment</figcaption></figure>
+  </div>
+  <ul>
+    <li><b>Chat:</b> click JR to ask anything about the course, the weeks, the app or cobot terms. Answers are formal and clear: the direct answer first, then the reason step by step. The chat has a mic, and a spoken question is sent straight away.</li>
+    <li><b>Pop-ups:</b> when you click things, JR pops up with a funny line and a strange move (spin, flip, moonwalk, glitch). The jokes are about the click, never about the person.</li>
+    <li><b>Celebrate:</b> now and then, and always with the Celebrate and Muchas gracias buttons, JR does the siuuu jump with a sound clip and confetti.</li>
+    <li>The 🔊 button in the side rail turns the sounds off, for example during a test.</li>
+  </ul>
+</section>
+
+<section id="extra">
+  <h2>Dark mode and voice input</h2>
+  <p class="lead">Two things that work across the whole app.</p>
+  <figure><img src="tour/15_dark.jpg" alt="Home dashboard in dark mode" loading="lazy"><figcaption>Home in dark mode</figcaption></figure>
+  <ul>
+    <li><b>Dark mode:</b> the moon button in the side rail switches between light and dark. The app remembers your choice.</li>
+    <li><b>Voice input:</b> the mic buttons next to text boxes. Click, talk, and the text appears where the cursor is. It stops by itself after 2 seconds of silence, or click again, press Esc or press Alt+M. The recording is not saved.</li>
+  </ul>
+</section>
+</main>
+<footer>Courseware Studio, ROBOOST project for SMEOT Hengelo. Runs on this laptop at http://localhost:5178.</footer>
+</body>
+</html>

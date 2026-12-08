@@ -1,0 +1,18 @@
+{
+  "id": "smeot",
+  "label": "SMEOT Hengelo (draft style tokens v0.1)",
+  "status": "Derived from Casper's Draft Visual.html v0.1. Needs formal alignment with SMEOT corporate identity before final publication.",
+  "institution": "SMEOT",
+  "module": "Collaborative Robotics",
+  "colors": {
+    "primary": "1B2A4A",
+    "secondary": "8A8183",
+    "surface": "EAE7E6",
+    "base": "FFFFFF",
+    "safety": "C0392B"
+  },
+  "font": "Arial",
+  "sizes": { "title": 22, "subheading": 16, "body": 11, "caption": 10, "headerFooter": 9 },
+  "page": { "size": "A4", "orientation": "portrait", "marginMm": 20 },
+  "address": "je"
+}

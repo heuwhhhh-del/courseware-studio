@@ -1,0 +1,36 @@
+{
+  "title": "Week 2: moving with Move Joint and Move Line",
+  "subtitle": "Test presentation (mock)",
+  "slides": [
+    {
+      "title": "What do you learn today?",
+      "bullets": [
+        "You choose between Move Joint and Move Line",
+        "You draw a line and a square"
+      ],
+      "notes": "Show the end goal.",
+      "visual": "",
+      "safety": ""
+    },
+    {
+      "title": "Move Joint and Move Line",
+      "bullets": [
+        "Move Joint: fast arc through open space",
+        "Move Line: straight line to the workpiece"
+      ],
+      "notes": "Draw both paths on the board.",
+      "visual": "AI_IMAGE: curved joint path versus straight linear path of a robot tool tip",
+      "safety": ""
+    },
+    {
+      "title": "Test safely",
+      "bullets": [
+        "Test a new program at low speed",
+        "Hand near the emergency stop"
+      ],
+      "notes": "Ask every student to point at the emergency stop.",
+      "visual": "VERIFIED_ASSET: photo_emergency_stop_teach_pendant | The emergency stop on the teach pendant",
+      "safety": "Always test at low speed first."
+    }
+  ]
+}

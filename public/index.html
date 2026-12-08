@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courseware Studio · SMEOT</title>
+<link rel="icon" href="/img/13_smeot_logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+<script>try{const t=localStorage.getItem('cs-theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ LANDING ============ -->
+<section id="landing" class="landing" aria-label="Welcome">
+  <header class="land-top">
+    <img src="/img/13_smeot_logo.svg" alt="SMEOT" class="logo logo-dark-hide">
+    <img src="/img/14_smeot_logo_white.svg" alt="SMEOT" class="logo logo-light-hide">
+    <nav class="land-nav" aria-label="Landing">
+      <a href="#land-weeks">The 7 weeks</a><a href="#land-play">Games</a>
+      <button class="theme-btn" data-theme-toggle aria-label="Switch light or dark mode"><span class="sun">☀</span><span class="moon">☾</span></button>
+      <button class="btn btn-primary" data-enter="home">Open the studio</button>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-copy">
+      <h1 class="hero-title">Cobot lessons,<br>made on Monday,<br>taught on Tuesday.</h1>
+      <p class="hero-lede">Courseware Studio turns the ROBOOST tracks into lesson plans, worksheets, slides, quizzes and exams for the SMEOT cobot course. The AI writes, checks and simplifies every page, and gets better from your feedback. You stay the teacher.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-lg" data-enter="studio">Make a lesson</button>
+        <button class="btn btn-ghost btn-lg" data-enter="games">Play the quiz</button>
+      </div>
+      <ul class="hero-facts" aria-label="Course facts">
+        <li><b>7</b><span>lesson weeks</span></li>
+        <li><b>4 h</b><span>per lesson day</span></li>
+        <li><b>NLQF 3</b><span>MBO level</span></li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <div class="perf" aria-hidden="true"></div>
+      <img src="/img/02_smeot_robot_cell.jpg" alt="The cobot cell in the SMEOT workshop in Hengelo" class="hero-photo">
+      <svg class="hero-arm" viewBox="0 0 300 300" aria-hidden="true">
+        <circle cx="70" cy="240" r="7" class="j"/>
+        <path id="armpath" d="M70 240 L120 140 L220 120" class="arm"/>
+        <circle cx="120" cy="140" r="6" class="j"/><circle cx="220" cy="120" r="5" class="j tcp"/>
+        <path d="M70 240 Q 160 60 240 150" class="arc"/>
+        <text x="182" y="98" class="lbl">Move Joint</text>
+        <path d="M120 250 L250 250" class="line"/><text x="160" y="270" class="lbl">Move Line</text>
+      </svg>
+      <figcaption>The real cell at SMEOT Hengelo. Every lesson is built for this station.</figcaption>
+    </figure>
+  </div>
+
+  <section id="land-how" class="land-sec" hidden>
+    <h2>One request, a team of AIs</h2>
+    <p class="sec-lede">You pick the week and the material. The studio does the rest and shows every step.</p>
+    <div class="flow" role="list">
+      <div class="flow-step" role="listitem"><span class="fs-n">1</span><h3>Research</h3><p>A web search finds real industry examples.</p></div>
+      <div class="flow-step" role="listitem"><span class="fs-n">2</span><h3>Draft</h3><p>The AI writes more than one version and keeps the clearest parts.</p></div>
+      <div class="flow-step" role="listitem"><span class="fs-n">3</span><h3>Fact check</h3><p>Every value is checked against Track 1. Unknown facts get a review marker.</p></div>
+      <div class="flow-step" role="listitem"><span class="fs-n">4</span><h3>Humanizer</h3><p>Short sentences, MBO 3 words, no AI phrases.</p></div>
+      <div class="flow-step" role="listitem"><span class="fs-n">5</span><h3>Export</h3><p>Word, PowerPoint, a live quiz or a game. Opens straight in Office.</p></div>
+    </div>
+  </section>
+
+  <section id="land-weeks" class="land-sec">
+    <h2>The 7 lesson weeks</h2>
+    <p class="sec-lede">Week N only teaches what week N covers. Later topics stay out.</p>
+    <ol class="week-rail" id="landWeeks"></ol>
+  </section>
+
+  <section class="land-sec gallery-sec">
+    <h2>Made for this workshop</h2>
+    <div class="mosaic" id="landGallery"></div>
+  </section>
+
+  <section id="land-play" class="land-sec play-sec">
+    <div>
+      <h2>Learning that moves</h2>
+      <p class="sec-lede">Students race through Cobot Runner and answer gates in the right lane, or play the live quiz in class on one screen. Questions come from the real exam bank and from quizzes you make.</p>
+      <button class="btn btn-primary btn-lg" data-enter="games">Open the games</button>
+    </div>
+    <img src="/img/12_smeot_workshop_students.png" alt="Students working in the SMEOT workshop" class="play-img">
+  </section>
+
+  <footer class="land-foot">
+    <span>ROBOOST · RoboCobo team · Saxion × SMEOT Hengelo</span>
+    <span>Runs on this computer. API keys stay in .env.</span>
+  </footer>
+</section>
+
+<!-- ============ APP SHELL ============ -->
+<div id="app" class="app" hidden>
+  <aside class="rail" aria-label="Main">
+    <button class="rail-logo" data-go="landing" aria-label="Back to the welcome page">
+      <img src="/img/13_smeot_logo.svg" alt="" class="logo-dark-hide"><img src="/img/14_smeot_logo_white.svg" alt="" class="logo-light-hide">
+    </button>
+    <nav class="rail-nav">
+      <a href="#home" data-go="home"><svg class="ico"><use href="#i-home"/></svg><span>Home</span></a>
+      <a href="#studio" data-go="studio"><svg class="ico"><use href="#i-make"/></svg><span>Studio</span></a>
+      <a href="#search" data-go="search"><svg class="ico"><use href="#i-search"/></svg><span>Search</span></a>
+      <a href="#calendar" data-go="calendar"><svg class="ico"><use href="#i-cal"/></svg><span>Calendar</span></a>
+      <a href="#games" data-go="games"><svg class="ico"><use href="#i-game"/></svg><span>Games</span></a>
+      <a href="#library" data-go="library"><svg class="ico"><use href="#i-book"/></svg><span>Library</span></a>
+      <a href="#memory" data-go="memory"><svg class="ico"><use href="#i-brain"/></svg><span>Memory</span></a>
+      <a href="#ai" data-go="ai"><svg class="ico"><use href="#i-ai"/></svg><span>Settings</span></a>
+    </nav>
+    <div class="rail-foot">
+      <button class="theme-btn" data-theme-toggle aria-label="Switch light or dark mode"><span class="sun">☀</span><span class="moon">☾</span></button>
+      <button class="theme-btn snd-btn" id="jrSound" aria-pressed="true" aria-label="JR sounds on or off" title="JR sounds"><span class="on">🔊</span><span class="off">🔇</span></button>
+      <span class="prov-dot" id="provDot" title="AI status"></span>
+    </div>
+  </aside>
+
+  <main id="main" class="main" tabindex="-1">
+    <!-- HOME -->
+    <section class="view" data-view="home">
+      <header class="view-head">
+        <div><h1>Good to see you</h1><p class="muted" id="homeSub">Here is where the course stands.</p></div>
+        <div class="head-actions"><button class="btn btn-ghost celebrate-btn" id="celebrate" title="JR does the siuuu">🎉 Celebrate</button><button class="btn btn-ghost celebrate-btn" id="gracias" title="Muchas gracias, afición">🙏 Muchas gracias</button><button class="btn btn-ghost" id="shareWa">Share data pool on WhatsApp</button><button class="btn btn-primary" data-go="studio">Make a lesson</button></div>
+      </header>
+      <div class="bento">
+        <article class="tile t-wide"><div class="tile-head"><div><h2>Lesson day plan</h2><p class="muted small">Click a week to see its blocks and goals.</p></div><div class="seg" id="weekSeg" role="tablist" aria-label="Week"></div></div><div class="wk-split"><div id="chartWeeks" class="chart"></div><div id="weekDetail" class="wk-detail" aria-live="polite"></div></div></article>
+        <article class="tile countdown-tile"><h2>Next deadline</h2><div id="countdown" class="countdown"></div></article>
+        <article class="tile t-wide"><div class="tile-head"><div><h2>Course coverage</h2><p class="muted small">What is made for each week. Click a cell to make it in the Studio.</p></div><div class="cov-key"><span><i class="c0"></i>none</span><span><i class="c1"></i>1</span><span><i class="c2"></i>2</span><span><i class="c3"></i>3+</span></div></div><div id="coverage" class="coverage"></div><p class="muted small" id="covStat"></p></article>
+        <article class="tile"><h2>Made so far</h2><div id="chartMade" class="chart donut-wrap"></div></article>
+        <article class="tile t-wide"><div class="tile-head"><div><h2>Quality over time</h2><p class="muted small">The AI scores every new material from 1 to 5. Hover a dot to see which one.</p></div></div><div id="qualityChart" class="chart"></div></article>
+        <article class="tile"><h2>Next up</h2><ul id="nextEvents" class="next-list"></ul><button class="link-btn" data-go="calendar">Open calendar</button><h2 class="mt">AI</h2><ul id="homeProviders" class="prov-mini"></ul></article>
+      </div>
+    </section>
+
+    <!-- STUDIO -->
+    <section class="view" data-view="studio" hidden>
+      <header class="view-head"><div><h1>Studio</h1><p class="muted">Pick a week and a material. The AI writes it, checks it against Track 1 and makes it simple.</p></div></header>
+      <div class="studio">
+        <form id="form" class="panel form-panel" novalidate>
+          <div class="field"><span class="flabel">Week</span><div id="weekPick" class="week-pick" role="radiogroup" aria-label="Week"></div><input type="hidden" name="week" id="week" value="1"></div>
+          <div class="field"><span class="flabel">Material</span><div id="matPick" class="mat-pick" role="radiogroup" aria-label="Material"></div><input type="hidden" name="material" id="material" value="lesson_plan"></div>
+          <details class="more" open>
+            <summary>Content options</summary>
+            <div class="grid2">
+              <label class="field">Level<select name="level"><option value="3">NLQF 3</option><option value="4">NLQF 4</option></select></label>
+              <label class="field">Language<select name="language"><option value="en">English</option><option value="nl">Dutch</option></select></label>
+              <label class="field">Detail<select name="detail"><option value="deep">Deep (step, check, common mistake)</option><option value="normal">Normal</option></select></label>
+              <label class="field">Machine<select name="machine" id="machine"></select></label>
+            </div>
+            <label class="field">Extra request<textarea name="topic" rows="2" data-mic placeholder="For example: case 3, crate filling with the red and white button"></textarea></label>
+            <div class="toggles">
+              <label class="tog"><input type="checkbox" name="ensemble" checked><span>Best of several</span><small>Writes more than one version, keeps the clearest</small></label>
+              <label class="tog"><input type="checkbox" name="differentiate"><span>Extra support + challenge</span><small>Two levels in one sheet</small></label>
+              <label class="tog"><input type="checkbox" name="glossary"><span>Word list EN / NL</span><small>Hard words in simple words</small></label>
+              <label class="tog"><input type="checkbox" name="research"><span>Web research</span><small>Real industry examples</small></label>
+              <label class="tog"><input type="checkbox" name="smeotContext" checked><span>SMEOT setup</span><small>Use the real station</small></label>
+              <label class="tog"><input type="checkbox" name="images"><span>Illustrations</span><small>Concept drawings only</small></label>
+            </div>
+          </details>
+          <details class="more" hidden>
+            <summary>Advanced</summary>
+            <div class="grid2">
+              <label class="field">Editor / writer<select name="drafter" class="prov"></select></label>
+              <label class="field">Fact check<select name="reviewer" class="prov none"></select></label>
+              <label class="field">Humanizer<select name="humanizer" class="prov none"></select></label>
+              <label class="field">Images<select name="imageProvider" class="prov img"></select></label>
+            </div>
+            <input type="hidden" name="identity" value="smeot"><input type="hidden" name="maxImages" value="3">
+          </details>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="go">Create material</button>
+          <ol class="steps" id="steps" aria-live="polite"></ol>
+        </form>
+
+        <div class="panel result-panel">
+          <div class="result-head">
+            <div><h2 id="docTitle">Nothing made yet</h2><p class="muted small" id="docSub">Your material appears here. Review markers show what a teacher must check.</p></div>
+            <div class="result-actions" id="resultActions" hidden>
+              <button class="btn btn-ghost" data-export="docx">Word</button>
+              <button class="btn btn-ghost" data-export="pptx">PowerPoint</button>
+              <button class="btn btn-ghost" data-export="html" title="Interactive HTML for students: ticks, notes, themes">Notebook</button>
+              <button class="btn btn-ghost" id="openOffice">Open in Office</button>
+              <button class="btn btn-ghost" id="playQuiz" hidden>Play as live quiz</button>
+            </div>
+          </div>
+          <div class="meters" id="meters" hidden></div>
+          <article id="preview" class="doc-preview"><div class="empty-state"><img src="/img/03_Drawing_of_the_SMEOT_station_cobot_plate_with_ball.jpg" alt=""><p>Pick a week and a material on the left, then press <b>Create material</b>.</p></div></article>
+          <div class="rate" id="rate" hidden>
+            <span>How good is this?</span>
+            <div class="stars" role="radiogroup" aria-label="Rating">${'★'}</div>
+            <input id="rateComment" data-mic placeholder="What should be different next time?">
+            <button class="btn btn-ghost" id="rateSend">Send feedback</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="view" data-view="search" hidden>
+      <div class="search-hero" id="searchHero">
+        <h1 class="search-logo">Search</h1>
+        <form id="searchForm" class="searchbar" role="search">
+          <svg class="ico"><use href="#i-search"/></svg>
+          <input id="q" name="q" data-mic="send" placeholder="Search the web, for example: cobot safety ISO 10218" autocomplete="off" aria-label="Search">
+          <label class="ai-sw"><input type="checkbox" id="qAi" checked><span>AI answer</span></label>
+          <button class="btn btn-primary">Search</button>
+        </form>
+        <div class="chips" id="searchChips"></div>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </section>
+
+    <!-- CALENDAR -->
+    <section class="view" data-view="calendar" hidden>
+      <header class="view-head">
+        <div><h1 id="calTitle">Calendar</h1><p class="muted">Lesson days, deadlines and your own events. Click a day to add something.</p></div>
+        <div class="head-actions">
+          <button class="btn btn-ghost" id="calPrev" aria-label="Previous month">‹</button>
+          <button class="btn btn-ghost" id="calToday">Today</button>
+          <button class="btn btn-ghost" id="calNext" aria-label="Next month">›</button>
+          <button class="btn btn-primary" id="calAdd">Add event</button>
+        </div>
+      </header>
+      <div class="cal-wrap">
+        <div class="cal-grid" id="calGrid"></div>
+        <aside class="panel cal-side">
+          <h2>Course timeline</h2>
+          <label class="field">Week 1 starts on<input type="date" id="calStart"></label>
+          <button class="btn btn-ghost btn-block" id="calReseed">Move all lesson days</button>
+          <ol class="cal-list" id="calList"></ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section class="view" data-view="games" hidden>
+      <header class="view-head"><div><h1>Games</h1><p class="muted">Practise the course with real exam questions.</p></div></header>
+      <div class="games-pick" id="gamesPick">
+        <button class="game-card gc-runner" data-game="runner"><span class="gc-art" aria-hidden="true"></span><h2>Cobot Runner</h2><p>Run down the workshop. Switch lanes to the right answer. Jump over boxes.</p><span class="btn btn-primary">Play</span></button>
+        <button class="game-card gc-quiz" data-game="quiz"><span class="gc-art" aria-hidden="true"></span><h2>Live quiz</h2><p>For the whole class on one screen. Four colours, a timer, points for speed.</p><span class="btn btn-primary">Start</span></button>
+      </div>
+      <div id="gameStage" class="game-stage" hidden></div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section class="view" data-view="library" hidden>
+      <header class="view-head"><div><h1>Library</h1><p class="muted">Everything the studio made, newest first. Open, edit, fix with AI or delete.</p></div></header>
+      <div class="lib-filters"><input id="libSearch" type="search" placeholder="Filter by title" aria-label="Filter by title"><select id="libWeek" aria-label="Week"><option value="">All weeks</option></select><select id="libMat" aria-label="Material"><option value="">All materials</option></select><span class="muted small" id="libCount"></span></div>
+      <div id="libList" class="lib-list"></div>
+    </section>
+
+    <!-- MEMORY -->
+    <section class="view" data-view="memory" hidden>
+      <header class="view-head"><div><h1>Memory</h1><p class="muted">Style lessons the studio learned from your feedback. Facts and safety values never change here: they only come from Track 1.</p></div>
+        <div class="head-actions"><button class="btn btn-primary" id="learnNow">Learn from feedback now</button></div></header>
+      <div class="mem-grid">
+        <div class="panel"><h2>Lessons</h2><ul id="lessonList" class="lesson-list"></ul>
+          <form id="lessonForm" class="lesson-form"><input name="text" data-mic placeholder="Add your own rule, for example: put a check line after every step" required><button class="btn btn-ghost">Add</button></form></div>
+        <div class="panel"><h2>Stats</h2><div id="memStats" class="mem-stats"></div></div>
+      </div>
+    </section>
+
+    <!-- AI -->
+    <section class="view" data-view="ai" hidden>
+      <header class="view-head"><div><h1>Settings</h1><p class="muted">The AI runs in the background. It scores every material it makes and learns from the scores and your stars.</p></div>
+        <div class="head-actions"><button class="btn btn-ghost" id="refreshModels">Check for updates</button></div></header>
+      <div id="aiOverview" class="ai-overview"></div>
+      <h2 class="sub-h">How the AI is learning</h2>
+      <div id="trainBoard" class="train-board"></div>
+      <details class="tech"><summary>Technical details (for the admin)</summary><div id="aiCards" class="ai-cards"></div><p class="muted small" id="modelsChecked"></p></details>
+    </section>
+  </main>
+</div>
+
+<!-- SMEOT JR -->
+<div id="jr" class="jr" aria-live="polite">
+  <div class="jr-bubble" id="jrBubble" hidden></div>
+  <img class="jr-siuuu" id="jrSiuuu" src="/img/jr/jr_siuuu.png" alt="" hidden>
+  <button class="jr-bot" id="jrBot" aria-label="Open SMEOT JR, the helper"><canvas id="jrCanvas" width="32" height="32"></canvas></button>
+</div>
+<div id="jrChat" class="jr-chat" hidden role="dialog" aria-label="SMEOT JR chat">
+  <header class="jr-chat-head" id="jrDrag"><canvas id="jrMini" width="32" height="32"></canvas><div><b>SMEOT JR</b><small id="jrModel">helper</small></div><button class="x" id="jrClose" aria-label="Close chat">×</button></header>
+  <div class="jr-log" id="jrLog"></div>
+  <form class="jr-form" id="jrForm"><input id="jrInput" data-mic="send" placeholder="Ask me anything about the course" autocomplete="off"><button class="btn btn-primary">Send</button></form>
+</div>
+
+<dialog id="libDialog" class="dialog dialog-wide" aria-labelledby="libDlgTitle">
+  <div class="ld-head"><div><h2 id="libDlgTitle">Edit material</h2><p class="muted small" id="libDlgSub"></p></div><button type="button" class="x" id="libDlgClose" aria-label="Close">×</button></div>
+  <div class="ld-fix">
+    <label for="libFixText"><b>Fix with AI</b> <span class="muted small">Say what should change. Facts and safety steps stay.</span></label>
+    <div class="ld-fix-row"><input id="libFixText" data-mic placeholder="For example: make the steps shorter and add a check after each step"><button type="button" class="btn btn-primary" id="libFixGo">Fix</button></div>
+    <div class="chips" id="libFixChips"></div>
+  </div>
+  <div class="ld-body"><textarea id="libEditor" spellcheck="true" aria-label="Material text"></textarea><div class="ld-preview doc" id="libPreview" aria-live="polite"></div></div>
+  <div class="dialog-actions"><span class="muted small" id="libDlgState">No changes yet.</span><button type="button" class="btn btn-ghost" id="libUndo" disabled>Undo AI fix</button><button type="button" class="btn btn-primary" id="libSave" disabled>Save changes</button></div>
+</dialog>
+<dialog id="evDialog" class="dialog">
+  <form method="dialog" id="evForm">
+    <h2 id="evTitle">New event</h2>
+    <input type="hidden" name="id">
+    <label class="field">Title<input name="title" required></label>
+    <div class="grid2"><label class="field">Date<input type="date" name="date" required></label>
+    <label class="field">Kind<select name="kind"><option value="custom">Custom</option><option value="lesson">Lesson</option><option value="deadline">Deadline</option><option value="exam">Exam</option></select></label></div>
+    <label class="field">Notes<textarea name="notes" rows="3" data-mic></textarea></label>
+    <div class="dialog-actions"><button type="button" class="btn btn-ghost danger" id="evDelete">Delete</button><span></span><button value="cancel" class="btn btn-ghost">Cancel</button><button value="ok" class="btn btn-primary">Save</button></div>
+  </form>
+</dialog>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-make" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-game" viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 0 1 4 4v3a3 3 0 0 1-5.4 1.8L14 15h-4l-1.6 1.8A3 3 0 0 1 3 15v-3a4 4 0 0 1 4-4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 11v3M6.5 12.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="12" r="1" fill="currentColor"/><circle cx="17.5" cy="14" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3h1V4zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3h-1V4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 15h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+
+<script src="/vendor/marked/marked.umd.js"></script>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

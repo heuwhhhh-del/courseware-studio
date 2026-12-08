@@ -1,0 +1,1322 @@
+{
+  "lessons": [
+    {
+      "id": "f076079130",
+      "text": "Shorten sentences like 'Move Joint drives all joints at once' to 'Move Joint moves all joints together'.",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Usable but needs tighter language and clearer checks.",
+      "created": "2026-11-23T18:50:59.646Z",
+      "by": "judge"
+    },
+    {
+      "id": "e6edbec05e",
+      "text": "Add a check step after each action, e.g., 'Check: Is the path curved?'",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Usable but needs tighter language and clearer checks.",
+      "created": "2026-11-23T18:50:59.646Z",
+      "by": "judge"
+    },
+    {
+      "id": "ac60f99fff",
+      "text": "Replace 'TCP' with 'tool center point (TCP)' on first use.",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Usable but needs tighter language and clearer checks.",
+      "created": "2026-11-23T18:50:59.646Z",
+      "by": "judge"
+    },
+    {
+      "id": "3f554a4bc3",
+      "text": "Use shorter sentences and avoid passive voice (e.g., 'Check: the tip just does not touch the paper' → 'Check the tip does not touch the paper').",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Usable but needs tightening for clarity and consistency.",
+      "created": "2026-11-23T19:47:02.710Z",
+      "by": "judge"
+    },
+    {
+      "id": "cdb6fa587c",
+      "text": "Remove the teacher-only table; keep only student-facing checks.",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Usable but needs tightening for clarity and consistency.",
+      "created": "2026-11-23T19:47:02.710Z",
+      "by": "judge"
+    },
+    {
+      "id": "1556066534",
+      "text": "Replace [REVIEW: ...] with a placeholder like 'Check the manual for max speed.'",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Usable but needs tightening for clarity and consistency.",
+      "created": "2026-11-23T19:47:02.710Z",
+      "by": "judge"
+    },
+    {
+      "id": "92fc653db9",
+      "text": "Use shorter sentences and avoid passive voice (e.g., 'The arm is moved' → 'Move the arm').",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor structural and language weaknesses but excellent safety and classroom readiness.",
+      "created": "2026-11-24T10:02:34.190Z",
+      "by": "judge"
+    },
+    {
+      "id": "0a9e90cb0f",
+      "text": "Add explicit checks for every student action (e.g., 'Check: J1 moves smoothly' after each step).",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor structural and language weaknesses but excellent safety and classroom readiness.",
+      "created": "2026-11-24T10:02:34.191Z",
+      "by": "judge"
+    },
+    {
+      "id": "ddbbd58fe8",
+      "text": "Replace long explanations with bullet points or tables for clarity.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor structural and language weaknesses but excellent safety and classroom readiness.",
+      "created": "2026-11-24T10:02:34.191Z",
+      "by": "judge"
+    },
+    {
+      "id": "fea5274062",
+      "text": "Shorten long sentences like 'This exam tests the six theory domains' to 'This exam covers all six domains'.",
+      "scope": "exam_theory",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor language and structure improvements needed.",
+      "created": "2026-11-24T10:05:18.049Z",
+      "by": "judge"
+    },
+    {
+      "id": "b38ad6e8ef",
+      "text": "Replace passive voice (e.g., 'is often mixed up') with active voice in coaching points.",
+      "scope": "exam_theory",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor language and structure improvements needed.",
+      "created": "2026-11-24T10:05:18.049Z",
+      "by": "judge"
+    },
+    {
+      "id": "e825db1f14",
+      "text": "Explain hard words like 'kinematics' in the word list.",
+      "scope": "exam_theory",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor language and structure improvements needed.",
+      "created": "2026-11-24T10:05:18.049Z",
+      "by": "judge"
+    },
+    {
+      "id": "5ff3822150",
+      "text": "Shorten long sentences like 'Teacher visually inspects the workspace and clears it.' to 'Teacher inspects and clears the workspace.'",
+      "scope": "practical_assignment",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor language and structure refinements needed.",
+      "created": "2026-11-24T10:51:40.408Z",
+      "by": "judge"
+    },
+    {
+      "id": "54117ee6e3",
+      "text": "Replace 'Note: What did you check?' with 'Noteer: Wat heb je gecontroleerd?' for consistency in Dutch assignments.",
+      "scope": "practical_assignment",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor language and structure refinements needed.",
+      "created": "2026-11-24T10:51:40.408Z",
+      "by": "judge"
+    },
+    {
+      "id": "a6d2ef1e16",
+      "text": "Use bullet points for common mistakes to improve readability.",
+      "scope": "practical_assignment",
+      "active": false,
+      "source": "learned",
+      "why": "judge mistral: Strong material with minor language and structure refinements needed.",
+      "created": "2026-11-24T10:51:40.408Z",
+      "by": "judge"
+    },
+    {
+      "id": "af6c62a319",
+      "text": "Add clear rubrics for all student checks.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The lesson plan is exceptionally well-structured, safe, faithful to the context, and ready for immediate classroom use.",
+      "created": "2026-12-01T10:10:34.911Z",
+      "by": "judge"
+    },
+    {
+      "id": "b805a1ca91",
+      "text": "Ensure all technical terms have glossary definitions.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The lesson plan is exceptionally well-structured, safe, faithful to the context, and ready for immediate classroom use.",
+      "created": "2026-12-01T10:10:34.912Z",
+      "by": "judge"
+    },
+    {
+      "id": "6d130497ab",
+      "text": "Keep sentences shorter to match the MBO level 3 reading proficiency.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and practical for an MBO level 3 cobot lesson, with minor improvements nee",
+      "created": "2026-12-01T10:12:35.271Z",
+      "by": "judge"
+    },
+    {
+      "id": "e26d70f178",
+      "text": "Explain complex terms like singularity immediately when they appear in the text.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and practical for an MBO level 3 cobot lesson, with minor improvements nee",
+      "created": "2026-12-01T10:12:35.272Z",
+      "by": "judge"
+    },
+    {
+      "id": "ac58307712",
+      "text": "Use active verbs for all instructional bullet points.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and practical for an MBO level 3 cobot lesson, with minor improvements nee",
+      "created": "2026-12-01T10:12:35.272Z",
+      "by": "judge"
+    },
+    {
+      "id": "f01036f862",
+      "text": "Shorten instructions further to keep sentences direct and clear for level 3 students.",
+      "scope": "worked_example",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and complete, closely following the template with strong safety and classr",
+      "created": "2026-12-01T10:17:54.613Z",
+      "by": "judge"
+    },
+    {
+      "id": "2155db1b0a",
+      "text": "Ensure every step strictly limits instructions to a single sentence before the action and check lines.",
+      "scope": "worked_example",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and complete, closely following the template with strong safety and classr",
+      "created": "2026-12-01T10:17:54.613Z",
+      "by": "judge"
+    },
+    {
+      "id": "43b20663b6",
+      "text": "Keep explanations of technical terms concise so they do not interrupt the flow of actions.",
+      "scope": "worked_example",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and complete, closely following the template with strong safety and classr",
+      "created": "2026-12-01T10:17:54.613Z",
+      "by": "judge"
+    },
+    {
+      "id": "2a034f577a",
+      "text": "Explain hard words like 'blending' or 'counter variable' directly in the text to help MBO level 3 students.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge deepseek: The material is well-structured and safe, but could benefit from simpler explanations of technical terms for MBO level 3",
+      "created": "2026-12-01T10:38:42.650Z",
+      "by": "judge"
+    },
+    {
+      "id": "79f340f104",
+      "text": "Add a specific student check step during the 80-minute practice block to verify progress.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge deepseek: The material is well-structured and safe, but could benefit from simpler explanations of technical terms for MBO level 3",
+      "created": "2026-12-01T10:38:42.651Z",
+      "by": "judge"
+    },
+    {
+      "id": "d3ed395f7a",
+      "text": "Shorten sentences in the theory explanation to maintain student engagement.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge deepseek: The material is well-structured and safe, but could benefit from simpler explanations of technical terms for MBO level 3",
+      "created": "2026-12-01T10:38:42.651Z",
+      "by": "judge"
+    },
+    {
+      "id": "0e99699342",
+      "text": "Write shorter sentences to improve readability for MBO level 3 students.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Good lesson plan with clear timing and strong safety protocols, but minor issues with sentence length and missing built-",
+      "created": "2026-12-01T10:38:44.016Z",
+      "by": "judge"
+    },
+    {
+      "id": "da28a8add9",
+      "text": "Add explicit checking steps inside each practice block to ensure students meet the goals.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Good lesson plan with clear timing and strong safety protocols, but minor issues with sentence length and missing built-",
+      "created": "2026-12-01T10:38:44.016Z",
+      "by": "judge"
+    },
+    {
+      "id": "050e9ab84a",
+      "text": "Explain hard technical terms immediately within the text.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge gemini: Good lesson plan with clear timing and strong safety protocols, but minor issues with sentence length and missing built-",
+      "created": "2026-12-01T10:38:44.016Z",
+      "by": "judge"
+    },
+    {
+      "id": "eeb5e37926",
+      "text": "Break down long sentences in step 1 into separate bullet points to improve readability.",
+      "scope": "practical_assignment",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and complete, missing only a 5 on language due to one slightly long instru",
+      "created": "2026-12-01T10:39:44.205Z",
+      "by": "judge"
+    },
+    {
+      "id": "c441ac0f19",
+      "text": "Limit each step to one single action to avoid student confusion during execution.",
+      "scope": "practical_assignment",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is exceptionally well-structured and complete, missing only a 5 on language due to one slightly long instru",
+      "created": "2026-12-01T10:39:44.205Z",
+      "by": "judge"
+    },
+    {
+      "id": "a44c9fde0a",
+      "text": "Add explicit checks or formative assessment moments within the 60-minute and 70-minute block rows.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is clear, practical, and well-structured for an MBO level 3 cobot class, though some definitions and in-cla",
+      "created": "2026-12-01T10:39:54.279Z",
+      "by": "judge"
+    },
+    {
+      "id": "865909cffd",
+      "text": "Keep the student action and instructor action columns strictly separated in every table row.",
+      "scope": "lesson_plan",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is clear, practical, and well-structured for an MBO level 3 cobot class, though some definitions and in-cla",
+      "created": "2026-12-01T10:39:54.279Z",
+      "by": "judge"
+    },
+    {
+      "id": "0ca0bb9270",
+      "text": "Write shorter sentences in steps to reduce cognitive load for MBO students.",
+      "scope": "practical_assignment",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is clear, safe, and closely follows the requested vocational format with minor room for simpler phrasing.",
+      "created": "2026-12-01T10:40:02.150Z",
+      "by": "judge"
+    },
+    {
+      "id": "194311ff50",
+      "text": "Include explicit timings for each subsection in the main steps to help teachers plan.",
+      "scope": "practical_assignment",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is clear, safe, and closely follows the requested vocational format with minor room for simpler phrasing.",
+      "created": "2026-12-01T10:40:02.150Z",
+      "by": "judge"
+    },
+    {
+      "id": "50fca34d04",
+      "text": "Remove Dutch words like 'Noteer' from the English text.",
+      "scope": "troubleshooting",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is well-structured and safe, but contains a stray Dutch word and lacks timing details for classroom use.",
+      "created": "2026-12-01T10:40:04.226Z",
+      "by": "judge"
+    },
+    {
+      "id": "09e9d7f169",
+      "text": "Add exact time estimates for each troubleshooting stage.",
+      "scope": "troubleshooting",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is well-structured and safe, but contains a stray Dutch word and lacks timing details for classroom use.",
+      "created": "2026-12-01T10:40:04.226Z",
+      "by": "judge"
+    },
+    {
+      "id": "2871343d19",
+      "text": "Include a concrete checklist for the teacher evaluation.",
+      "scope": "troubleshooting",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is well-structured and safe, but contains a stray Dutch word and lacks timing details for classroom use.",
+      "created": "2026-12-01T10:40:04.226Z",
+      "by": "judge"
+    },
+    {
+      "id": "cf17017b58",
+      "text": "Write shorter sentences and explain technical terms directly in the text.",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is well-written and faithful, but lacks explicit student action steps with checks and direct safety interve",
+      "created": "2026-12-01T10:40:46.000Z",
+      "by": "judge"
+    },
+    {
+      "id": "d3b26e10df",
+      "text": "Add concrete verification steps after each action item for students.",
+      "scope": "information_sheet",
+      "active": false,
+      "source": "learned",
+      "why": "judge auto: The material is well-written and faithful, but lacks explicit student action steps with checks and direct safety interve",
+      "created": "2026-12-01T10:40:46.000Z",
+      "by": "judge"
+    },
+    {
+      "id": "de2743f04a",
+      "text": "Include explicit time allocations in the instructor notes.",
+      "scope": "information_sheet",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is well-written and faithful, but lacks explicit student action steps with checks and direct safety interve",
+      "created": "2026-12-01T10:40:46.000Z",
+      "by": "judge"
+    },
+    {
+      "id": "0fe2cbfa2c",
+      "text": "Keep introduction sentences to a maximum of twelve words to improve readability for MBO students.",
+      "scope": "practical_assignment",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is well-structured and practical, but could benefit from more specific student note instructions and shorte",
+      "created": "2026-12-01T10:40:58.884Z",
+      "by": "judge"
+    },
+    {
+      "id": "035ac5e448",
+      "text": "Add explicit step-by-step navigation instructions for the teach pendant menus in the student section.",
+      "scope": "practical_assignment",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is well-structured and practical, but could benefit from more specific student note instructions and shorte",
+      "created": "2026-12-01T10:40:58.885Z",
+      "by": "judge"
+    },
+    {
+      "id": "b306ec58f8",
+      "text": "Ensure every student note field specifies what exact value or status needs to be written down.",
+      "scope": "practical_assignment",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is well-structured and practical, but could benefit from more specific student note instructions and shorte",
+      "created": "2026-12-01T10:40:58.885Z",
+      "by": "judge"
+    },
+    {
+      "id": "1a119b962f",
+      "text": "Shorten step one by splitting the long startup and verification text into two distinct sentences using active verbs.",
+      "scope": "information_sheet",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is usable and well-structured, but suffers from overly long sentences in the action steps and needs simpler",
+      "created": "2026-12-01T10:41:28.758Z",
+      "by": "judge"
+    },
+    {
+      "id": "28c546de9b",
+      "text": "Explain the technical term singularity simply in the instructor notes or student text to help MBO level 3 students.",
+      "scope": "information_sheet",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is usable and well-structured, but suffers from overly long sentences in the action steps and needs simpler",
+      "created": "2026-12-01T10:41:28.758Z",
+      "by": "judge"
+    },
+    {
+      "id": "65151a87a5",
+      "text": "Ensure the learning objective contains only one clear goal instead of combining motion types, TCP setup, and blending.",
+      "scope": "information_sheet",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is usable and well-structured, but suffers from overly long sentences in the action steps and needs simpler",
+      "created": "2026-12-01T10:41:28.758Z",
+      "by": "judge"
+    },
+    {
+      "id": "64573ccaa5",
+      "text": "Write shorter sentences for MBO level 3 students.",
+      "scope": "lesson_plan",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is practical and safe, but requires minor adjustments to student action ordering and vocabulary simplificat",
+      "created": "2026-12-01T10:41:37.128Z",
+      "by": "judge"
+    },
+    {
+      "id": "13110e30ab",
+      "text": "Explain the hard word 'singularity' in the text.",
+      "scope": "lesson_plan",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is practical and safe, but requires minor adjustments to student action ordering and vocabulary simplificat",
+      "created": "2026-12-01T10:41:37.128Z",
+      "by": "judge"
+    },
+    {
+      "id": "e34ede8ccc",
+      "text": "Ensure the student action comes before the teacher action in the schedule table.",
+      "scope": "lesson_plan",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The material is practical and safe, but requires minor adjustments to student action ordering and vocabulary simplificat",
+      "created": "2026-12-01T10:41:37.128Z",
+      "by": "judge"
+    },
+    {
+      "id": "08a3b499c1",
+      "text": "Simplify sentence structures in complex questions to improve readability for level 3 students.",
+      "scope": "practice_exam",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The practice exam is well-structured and aligns closely with the brief, but contains a few slightly long sentences in th",
+      "created": "2026-12-01T10:41:50.360Z",
+      "by": "judge"
+    },
+    {
+      "id": "0607e5d5cf",
+      "text": "Add clear headings to separate the student part from the instructor section more visibly.",
+      "scope": "practice_exam",
+      "active": true,
+      "source": "learned",
+      "why": "judge auto: The practice exam is well-structured and aligns closely with the brief, but contains a few slightly long sentences in th",
+      "created": "2026-12-01T10:41:50.360Z",
+      "by": "judge"
+    },
+    {
+      "id": "8ab911f070",
+      "text": "Simplify complex technical sentences into bullet points to improve readability.",
+      "scope": "lesson_plan",
+      "active": true,
+      "source": "learned",
+      "why": "judge glm: The material is exceptionally well-structured and safe, but contains a slightly long definition sentence in theory and a",
+      "created": "2026-12-02T08:46:49.631Z",
+      "by": "judge"
+    },
+    {
+      "id": "93aac348bf",
+      "text": "Ensure all technical terms like singularity are explained using simple everyday analogies.",
+      "scope": "lesson_plan",
+      "active": true,
+      "source": "learned",
+      "why": "judge glm: The material is exceptionally well-structured and safe, but contains a slightly long definition sentence in theory and a",
+      "created": "2026-12-02T08:46:49.631Z",
+      "by": "judge"
+    },
+    {
+      "id": "23485b80c6",
+      "text": "Verify that homework assignments do not ask for potentially unknown robot specifications.",
+      "scope": "lesson_plan",
+      "active": true,
+      "source": "learned",
+      "why": "judge glm: The material is exceptionally well-structured and safe, but contains a slightly long definition sentence in theory and a",
+      "created": "2026-12-02T08:46:49.631Z",
+      "by": "judge"
+    }
+  ],
+  "feedback": [],
+  "history": [
+    {
+      "id": "724243d32f",
+      "t": "2026-12-02T08:46:48.361Z",
+      "week": 1,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 1 - Working Safely, Switching On and Off, and Moving by Hand",
+      "saved": "W1_lesson_plan_2026-12-02T08-46-48-358Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.2,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 4,
+        "classroom": 4
+      },
+      "judge": "glm",
+      "writer": "gemini",
+      "verdict": "The material is exceptionally well-structured and safe, but contains a slightly long definition sentence in theory and asks for specific robot payload values in the homework."
+    },
+    {
+      "id": "62f027a107",
+      "t": "2026-12-01T10:41:49.384Z",
+      "week": 6,
+      "material": "practice_exam",
+      "language": "en",
+      "level": 3,
+      "title": "Practice Exam Cobot Basics Week 6",
+      "saved": "W6_practice_exam_2026-12-01T10-41-49-382Z",
+      "format": "markdown",
+      "providers": [
+        "glm",
+        "gemini",
+        "mistral"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.4,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 4,
+        "faithfulness": 5,
+        "classroom": 5
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The practice exam is well-structured and aligns closely with the brief, but contains a few slightly long sentences in the theory and case sections."
+    },
+    {
+      "id": "9c4a9f2d66",
+      "t": "2026-12-01T10:41:36.215Z",
+      "week": 4,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 4 - Patterns and Frames",
+      "saved": "W4_lesson_plan_2026-12-01T10-41-36-208Z",
+      "format": "markdown",
+      "providers": [
+        "glm",
+        "gemini",
+        "mistral"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.2,
+      "scores": {
+        "language": 4,
+        "structure": 3,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is practical and safe, but requires minor adjustments to student action ordering and vocabulary simplification."
+    },
+    {
+      "id": "f0b1fddfa0",
+      "t": "2026-12-01T10:41:27.582Z",
+      "week": 2,
+      "material": "information_sheet",
+      "language": "en",
+      "level": 3,
+      "title": "Positions and Motion Types",
+      "saved": "W2_information_sheet_2026-12-01T10-41-27-580Z",
+      "format": "markdown",
+      "providers": [
+        "glm",
+        "gemini",
+        "mistral"
+      ],
+      "reviewMarkers": 0,
+      "score": 3.6,
+      "scores": {
+        "language": 3,
+        "structure": 3,
+        "safety": 4,
+        "faithfulness": 4,
+        "classroom": 4
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is usable and well-structured, but suffers from overly long sentences in the action steps and needs simpler explanations for technical terms."
+    },
+    {
+      "id": "ac51430c8c",
+      "t": "2026-12-01T10:40:57.324Z",
+      "week": 5,
+      "material": "practical_assignment",
+      "language": "en",
+      "level": 3,
+      "title": "Inputs, outputs, and subroutines – 240 minutes",
+      "saved": "W5_practical_assignment_2026-12-01T10-40-57-322Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.2,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 4,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is well-structured and practical, but could benefit from more specific student note instructions and shorter sentences."
+    },
+    {
+      "id": "5006db12a5",
+      "t": "2026-12-01T10:40:44.400Z",
+      "week": 5,
+      "material": "information_sheet",
+      "language": "en",
+      "level": 3,
+      "title": "Working with Inputs and Outputs",
+      "saved": "W5_information_sheet_2026-12-01T10-40-44-398Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0,
+      "score": 3.8,
+      "scores": {
+        "language": 4,
+        "structure": 3,
+        "safety": 3,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is well-written and faithful, but lacks explicit student action steps with checks and direct safety interventions in the student section."
+    },
+    {
+      "id": "0b4668943f",
+      "t": "2026-12-01T10:40:19.706Z",
+      "week": 4,
+      "material": "case_study",
+      "language": "en",
+      "level": 3,
+      "title": "Practical Case Study: Crate Filling and Palletizing Using Custom Frames",
+      "saved": "W4_case_study_2026-12-01T10-40-19-704Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "fe3ea89921",
+      "t": "2026-12-01T10:40:13.332Z",
+      "week": 5,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 5 - Inputs, Outputs, and Program Structure",
+      "saved": "W5_lesson_plan_2026-12-01T10-40-13-331Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "31683c6afd",
+      "t": "2026-12-01T10:40:03.157Z",
+      "week": 6,
+      "material": "troubleshooting",
+      "language": "en",
+      "level": 3,
+      "title": "Troubleshooting Challenge: Stalled Pick and Place Cycle",
+      "saved": "W6_troubleshooting_2026-12-01T10-40-03-155Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.4,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is well-structured and safe, but contains a stray Dutch word and lacks timing details for classroom use."
+    },
+    {
+      "id": "f25ce4abfb",
+      "t": "2026-12-01T10:40:00.898Z",
+      "week": 4,
+      "material": "practical_assignment",
+      "language": "en",
+      "level": 3,
+      "title": "Crate filling, palletizing, and coordinate frames – 135 minutes",
+      "saved": "W4_practical_assignment_2026-12-01T10-40-00-897Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.4,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is clear, safe, and closely follows the requested vocational format with minor room for simpler phrasing."
+    },
+    {
+      "id": "09c07911ad",
+      "t": "2026-12-01T10:39:58.631Z",
+      "week": 2,
+      "material": "practical_assignment",
+      "language": "en",
+      "level": 3,
+      "title": "Positions and motion: Move Joint, Move Line, and Move Circle – 135 minutes",
+      "saved": "W2_practical_assignment_2026-12-01T10-39-58-628Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "33121f034f",
+      "t": "2026-12-01T10:39:53.022Z",
+      "week": 6,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 6 - Troubleshooting, Integration, and Practice Exam",
+      "saved": "W6_lesson_plan_2026-12-01T10-39-53-014Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.2,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 4,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is clear, practical, and well-structured for an MBO level 3 cobot class, though some definitions and in-class checks can be refined."
+    },
+    {
+      "id": "84c7a49661",
+      "t": "2026-12-01T10:39:43.082Z",
+      "week": 3,
+      "material": "practical_assignment",
+      "language": "en",
+      "level": 3,
+      "title": "Pick and place, loops, and stacking – 140 minutes",
+      "saved": "W3_practical_assignment_2026-12-01T10-39-43-080Z",
+      "format": "markdown",
+      "providers": [
+        "auto",
+        "gemini"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.8,
+      "scores": {
+        "language": 4,
+        "structure": 5,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 5
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is exceptionally well-structured and complete, missing only a 5 on language due to one slightly long instructional sentence."
+    },
+    {
+      "id": "656d831e5d",
+      "t": "2026-12-01T10:39:07.849Z",
+      "week": 3,
+      "material": "worked_example",
+      "language": "en",
+      "level": 3,
+      "title": "Week 3: Pick-and-Place and Stacking with a Loop",
+      "saved": "W3_worked_example_2026-12-01T10-39-07-847Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "aac81a1ab5",
+      "t": "2026-12-01T10:39:02.895Z",
+      "week": 1,
+      "material": "worked_example",
+      "language": "en",
+      "level": 3,
+      "title": "Week 1: Safe Startup, Jogging, and Hand Guiding",
+      "saved": "W1_worked_example_2026-12-01T10-39-02-893Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "3d460c4847",
+      "t": "2026-12-01T10:38:52.093Z",
+      "week": 1,
+      "material": "information_sheet",
+      "language": "en",
+      "level": 3,
+      "title": "Week 1: Safe Start and Manual Control",
+      "saved": "W1_information_sheet_2026-12-01T10-38-52-086Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "79bf8da01c",
+      "t": "2026-12-01T10:38:43.028Z",
+      "week": 1,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 1 - Working Safely, Switching On and Off, and Moving by Hand",
+      "saved": "W1_lesson_plan_2026-12-01T10-38-43-026Z",
+      "format": "markdown",
+      "providers": [
+        "glm",
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.4,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "gemini",
+      "writer": "gemini",
+      "verdict": "Good lesson plan with clear timing and strong safety protocols, but minor issues with sentence length and missing built-in checks."
+    },
+    {
+      "id": "2b1ef95a72",
+      "t": "2026-12-01T10:38:40.791Z",
+      "week": 3,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 3 - Gripping, Pick-and-Place, and Stacking",
+      "saved": "W3_lesson_plan_2026-12-01T10-38-40-789Z",
+      "format": "markdown",
+      "providers": [
+        "glm",
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.6,
+      "scores": {
+        "language": 4,
+        "structure": 5,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 4
+      },
+      "judge": "deepseek",
+      "writer": "gemini",
+      "verdict": "The material is well-structured and safe, but could benefit from simpler explanations of technical terms for MBO level 3 students."
+    },
+    {
+      "id": "70fa876232",
+      "t": "2026-12-01T10:38:39.860Z",
+      "week": 2,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 2 - Positions and Motion (Move Joint, Move Line, Move Circle)",
+      "saved": "W2_lesson_plan_2026-12-01T10-38-39-856Z",
+      "format": "markdown",
+      "providers": [
+        "glm",
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "cae7a0e7f6",
+      "t": "2026-12-01T10:17:53.486Z",
+      "week": 1,
+      "material": "worked_example",
+      "language": "en",
+      "level": 3,
+      "title": "Week 1: Safe Startup, Jogging, and Hand Guiding",
+      "saved": "W1_worked_example_2026-12-01T10-17-53-485Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.6,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 5
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is exceptionally well-structured and complete, closely following the template with strong safety and classroom readiness."
+    },
+    {
+      "id": "ad8c25307a",
+      "t": "2026-12-01T10:14:43.023Z",
+      "week": 1,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 1 - Working Safely, Switching On and Off, and Moving by Hand",
+      "saved": "W1_lesson_plan_2026-12-01T10-14-43-022Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0
+    },
+    {
+      "id": "bef09b7130",
+      "t": "2026-12-01T10:12:34.085Z",
+      "week": 2,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 2 - Positions and Motion (Move Joint, Move Line, Move Circle)",
+      "saved": "W2_lesson_plan_2026-12-01T10-12-34-081Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 1,
+      "score": 4.8,
+      "scores": {
+        "language": 4,
+        "structure": 5,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 5
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The material is exceptionally well-structured and practical for an MBO level 3 cobot lesson, with minor improvements needed in sentence length and vocabulary explanation."
+    },
+    {
+      "id": "074e01b157",
+      "t": "2026-12-01T10:10:33.892Z",
+      "week": 1,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Lesson Plan: Week 1 - Working Safely, Switching On and Off, and Moving by Hand",
+      "saved": "W1_lesson_plan_2026-12-01T10-10-33-888Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "auto"
+      ],
+      "reviewMarkers": 0,
+      "score": 5,
+      "scores": {
+        "language": 5,
+        "structure": 5,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 5
+      },
+      "judge": "auto",
+      "writer": "gemini",
+      "verdict": "The lesson plan is exceptionally well-structured, safe, faithful to the context, and ready for immediate classroom use."
+    },
+    {
+      "id": "69b373a572",
+      "t": "2026-11-24T10:51:38.819Z",
+      "week": 1,
+      "material": "practical_assignment",
+      "language": "en",
+      "level": 3,
+      "title": "Switch on, move by hand, and save positions – 120 minutes",
+      "saved": "W1_practical_assignment_2026-11-24T10-51-38-817Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "mistral",
+        "auto"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.6,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 5
+      },
+      "judge": "mistral",
+      "writer": "mistral",
+      "verdict": "Strong material with minor language and structure refinements needed."
+    },
+    {
+      "id": "dfe34f0498",
+      "t": "2026-11-24T10:05:15.537Z",
+      "week": 7,
+      "material": "exam_theory",
+      "language": "en",
+      "level": 3,
+      "title": "Cobot Basics – Exam Component 1: Theory",
+      "saved": "W7_exam_theory_2026-11-24T10-05-15-535Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "mistral",
+        "auto"
+      ],
+      "reviewMarkers": 0,
+      "score": 4.6,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 5,
+        "classroom": 5
+      },
+      "judge": "mistral",
+      "writer": "mistral",
+      "verdict": "Strong material with minor language and structure improvements needed."
+    },
+    {
+      "id": "01a2e93629",
+      "t": "2026-11-24T10:02:31.625Z",
+      "week": 1,
+      "material": "lesson_plan",
+      "language": "en",
+      "level": 3,
+      "title": "Week 1: Working safely, switching on and off, moving by hand",
+      "saved": "W1_lesson_plan_2026-11-24T10-02-31-610Z",
+      "format": "markdown",
+      "providers": [
+        "gemini",
+        "mistral",
+        "auto"
+      ],
+      "reviewMarkers": 3,
+      "score": 4.2,
+      "scores": {
+        "language": 4,
+        "structure": 4,
+        "safety": 5,
+        "faithfulness": 4,
+        "classroom": 4
+      },
+      "judge": "mistral",
+      "writer": "mistral",
+      "verdict": "Strong material with minor structural and language weaknesses but excellent safety and classroom readiness."
+    }
+  ],
+  "meta": {
+    "lastLearnAt": null,
+    "feedbackSinceLearn": 0
+  },
+  "models": {
+    "mistral": {
+      "information_sheet": {
+        "n": 1,
+        "avg": 4,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "lesson_plan": {
+        "n": 1,
+        "avg": 4.2,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "exam_theory": {
+        "n": 1,
+        "avg": 4.6,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "practical_assignment": {
+        "n": 1,
+        "avg": 4.6,
+        "ratings": 0,
+        "ratingAvg": 0
+      }
+    },
+    "mock": {
+      "information_sheet": {
+        "n": 1,
+        "avg": 3.6,
+        "ratings": 0,
+        "ratingAvg": 0
+      }
+    },
+    "gemini": {
+      "lesson_plan": {
+        "n": 7,
+        "avg": 4.48,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "worked_example": {
+        "n": 1,
+        "avg": 4.6,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "practical_assignment": {
+        "n": 3,
+        "avg": 4.47,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "troubleshooting": {
+        "n": 1,
+        "avg": 4.4,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "information_sheet": {
+        "n": 2,
+        "avg": 3.7,
+        "ratings": 0,
+        "ratingAvg": 0
+      },
+      "practice_exam": {
+        "n": 1,
+        "avg": 4.4,
+        "ratings": 0,
+        "ratingAvg": 0
+      }
+    }
+  },
+  "exemplars": {
+    "exam_theory": [
+      {
+        "score": 4.6,
+        "t": "2026-11-24T10:05:18.049Z",
+        "text": "# Cobot Basics – Exam Component 1: Theory\n*30 minutes | 30 points total*\n\n**Name:** _______________________\n**Student ID:** ___________________\n**Date:** _______________________\n**Examiner:** ___________________\n\n---\n\n## Knowledge domains covered\nThis exam tests the six theory domains:\n1. Cobot vs industrial robot, system components\n2. Safety standards, modes, and procedures\n3. Kinematics, coordinate systems, TCP, payload\n4. Motion control and manual operation\n5. Programming logic and structure\n6. Connectivity and diagnostics\n\n---\n\n## Instructions\nAnswer all questions.\nWrite clearly. Cross out mistakes with one line.\nFor multiple choice, circle one letter (A, B, C, or D).\nFor open questions, answer in short, complete sentences.\nIf you finish early, check your answers and read the word list.\n\n---\n\n### Domain 1: Cobot vs industrial robot, system components (5 points)\n\n**1.1** What is the main difference between a cobot and a traditional industrial robot?\nA) A cobot is always smaller.\nB) A cobot uses force sensors to detect collisions and can work alongside humans in a shared space.\nC) A cobot only works with plastic parts.\nD) A cobot does not need a controller.\n\n**1.2** Which part of the cobot system acts as the \"brain\" and also holds the external inputs and outputs?\nA) The teach pendant\nB) The robot arm\nC) The controller\nD) The tool flange\n\n**1.3** Name the five main physical parts of every cobot system.\nNote: ________________________________________________________\n\n---\n\n### Domain 2: Safety standards, modes, and procedures (5 points)\n\n**2.1** Which standard covers the safety requirements for cobot systems today?\nA) ISO 9001\nB) ISO 10218-1:2025 and ISO 10218-2:2025\nC) CE marking only\nD) ISO 13849\n\n**2.2** In which collaborative mode does the robot stop when a person ent"
+      }
+    ],
+    "practical_assignment": [
+      {
+        "score": 4.8,
+        "t": "2026-12-01T10:39:44.205Z",
+        "text": "# Pick and place, loops, and stacking – 140 minutes\n\n**Objective**\nYou can run a pick-and-place cycle with approach and retreat points, use a loop with a counter variable, and apply a Z offset to stack parts.\n\n**Materials**\nDoosan M1013 with Dr. Dart, electric OnRobot two-finger gripper, three aluminum blocks, workstation table, emergency stop button.\n\n**PPE**\nNo loose clothing. Long hair must be tied back.\n\n---\n\n## Part 1: Pick and place with approach and retreat – 80 minutes\n\n### Introduction\nProgram the cobot to pick up an aluminum block from a pickup spot and place it at a drop-off spot. Use approach and retreat points to prevent collisions. Disable blending at the pick and place points.\n\n### Steps\n\n1. Visually inspect the workspace and clear it, switch on controller power, wait for the teach pendant to boot, release the emergency stop, test the emergency stop button, and press Servo On.\n   See Information Sheet: Safe startup and shutdown.\n   Note: What did you check? ______\n\n2. Move the cobot to a safe Home position.\n   Note: What position is the arm in? ______\n\n3. Move the cobot using Move Joint to an approach point directly above the pickup spot.\n   Note: Is the path clear of obstacles? ______\n\n4. Move the cobot using Move Line straight down to the pick point.\n   Note: Does the TCP align with the block? ______\n   > [!TIP]\n   > Set blending to zero at the pick point so the cobot comes to a complete stop before closing the gripper.\n\n5. Close the gripper to grasp the block and wait for a short duration to stabilize the grip.\n   Note: Did the gripper secure the block? ______\n\n6. Retract straight upward using Move Line to the approach point.\n   Note: Did the block clear the surface vertically? ______\n\n7. Move via Move Joint to a point directly above the drop-off locat"
+      },
+      {
+        "score": 4.6,
+        "t": "2026-11-24T10:51:40.408Z",
+        "text": "# Switch on, move by hand, and save positions – 120 minutes\n\n**Objective**\nYou can switch the Doosan M1013 on and off safely, move each joint J1–J6 and along X, Y, Z, and save a waypoint by hand guiding.\n\n**Materials**\nDoosan M1013 with Dr. Dart, teach pendant, pointer pin, table with mark, emergency stop button.\n\n**PPE**\nNo loose clothing. Long hair must be tied back.\n\n---\n\n## Part 1: Switch on safely – 20 minutes\n\n### Worked example (teacher does once)\n1. Teacher visually inspects the workspace and clears it.\n2. Teacher switches on controller power.\n3. Teacher waits until the teach pendant has booted.\n4. Teacher releases the emergency stop if it is pressed.\n5. Teacher tests the emergency stop button.\n6. Teacher presses Servo On and confirms the arm holds its position.\n\nCheck: the teach pendant shows “Servo On” and the arm does not sag.\n\n### Your turn\n1. Visually inspect the workspace and clear it.\n   Note: What did you check? ______\n   Check: nothing is inside the reach of the arm.\n   Common mistake: forgetting to check under the table.\n\n2. Switch on controller power.\n   Check: the teach pendant screen lights up.\n\n3. Wait until the teach pendant has fully booted.\n   Check: the home screen appears.\n\n4. Release the emergency stop if it is pressed.\n   Check: the red button pops out.\n\n5. Test the emergency stop button.\n   Check: pressing the button cuts drive power and halts all motion.\n\n6. Press Servo On.\n   Check: the arm holds its position without sagging.\n\n[SAFETY]\nNever press Servo On if anyone is still inside the workspace.\nNever press Servo On if the emergency stop button has not been tested.\n\n---\n## Part 2: Move each joint J1–J6 – 30 minutes\n\n### Worked example (teacher does once)\nTeacher uses joint jogging to move J1 left and right, J2 up and down, J3 to bend the"
+      },
+      {
+        "score": 4.4,
+        "t": "2026-12-01T10:40:02.150Z",
+        "text": "# Crate filling, palletizing, and coordinate frames – 135 minutes\n\n**Objective**\nYou can fill a crate in rows and columns using X and Y offsets, apply a Z offset for multi-layer palletizing, and explain the difference between the Base, Tool, and User frames.\n\n**Materials**\nDoosan M1013 with Dr. Dart, electric OnRobot two-finger gripper, workstation table, grid tray for crate filling, mini-pallet for palletizing, angled fixture, emergency stop button.\n\n**PPE**\nNo loose clothing. Long hair must be tied back. Safety shoes.\n\n---\n\n## Part 1: Crate filling in rows and columns – 75 minutes\n\n### Introduction\nProgram the cobot to place objects into a grid crate by calculating row and column positions along the X and Y axes. Ensure you disable blending at each drop-off point so the gripper stops completely before releasing the product.\n\n### Steps\n\n1. Visually inspect the workspace and clear it.\n   Switch on controller power.\n   Wait for the teach pendant to boot.\n   Release the emergency stop.\n   Test the emergency stop button.\n   Press Servo On.\n   See Information Sheet: Safe startup and shutdown.\n   Note: What did you check? ______\n\n2. Move the cobot to a safe Home position using Move Joint.\n   Note: What position is the arm in? ______\n\n3. Move the cobot to an approach point directly above the first position in the crate.\n   Note: Is the path clear of obstacles? ______\n\n4. Move the cobot straight down via Move Line to the drop-off point in the first row and column.\n   Note: Does the TCP align with the target slot? ______\n   > [!TIP]\n   > Set blending to zero at the drop-off point so the cobot comes to a complete stop before opening the gripper.\n\n5. Open the gripper to release the object and wait for a short duration to stabilize.\n   Note: Did the gripper release the object clea"
+      }
+    ],
+    "lesson_plan": [
+      {
+        "score": 5,
+        "t": "2026-12-01T10:10:34.912Z",
+        "text": "# Lesson Plan: Week 1 - Working Safely, Switching On and Off, and Moving by Hand\n\n## Information for Students\n\nWelcome to the first day of your cobot course. Today, you will learn how to work safely with a collaborative robot. You will learn the parts of the cobot, how to switch it on and off, how to move it using the joints and axes, and how to guide it by hand.\n\n> [!SAFETY] Always inspect the workspace before you start. Make sure no objects block the robot and keep your fingers away from pinch points.\n\n"
+      },
+      {
+        "score": 4.8,
+        "t": "2026-12-01T10:12:35.272Z",
+        "text": "# Lesson Plan: Week 2 - Positions and Motion (Move Joint, Move Line, Move Circle)\n\n## Information for Students\n\nWelcome to week 2 of your cobot course. Today, you will learn how the robot moves from one point to another. You will use three motion types: Move Joint, Move Line, and Move Circle. You will also learn what a TCP (Tool Center Point, the actual working tip of the tool) is, how to mount a pen tool, how to change the orientation (Rx, Ry, Rz, the rotation angles of the tool around the X, Y, and Z axes), and how to use blending (smoothing the corner between two movements so the robot does not stop).\n\n> [!SAFETY] Always inspect the workspace and test the emergency stop before you switch on motor power. Keep your hand near the emergency stop button when running a new program. Make sure no objects or body parts block the arm.\n\n> [!TIP] Work together in your pairs. While one pair operates the robot, the other pair works on the exercises and checks the steps.\n\n[VERIFIED_ASSET: foto_doosan_m1013_teach_pendant | Caption: Dr. Dart teach pendant screen for programming motions]\n\n## Exercises\n\n### Exercise 1: Drawing a Straight Line, Square, and Circle with the Pen\n\nIn this exercise, you will mount the pen tool, set the TCP, and combine Move Joint, Move Line, and Move Circle to draw shapes on paper.\n\n1. Inspect the workspace and clear all loose items. Switch on controller power, wait for the teach pendant to boot, release the emergency stop, and activate motor power via the Servo On button.\n   - Check: The teach pendant is active and Servo On is engaged.\n2. Mount the pen tool in the OnRobot two-finger gripper [REVIEW: confirm pen clamping method in SMEOT setup].\n   - Check: The pen is securely fastened in the gripper.\n3. Set the TCP for the pen tip in the Tool Settings menu o"
+      },
+      {
+        "score": 4.6,
+        "t": "2026-12-01T10:38:42.651Z",
+        "text": "# Lesson Plan: Week 3 - Gripping, Pick-and-Place, and Stacking\n\n## Information for Students\n\nWelcome to week 3 of your cobot course. Today, you will learn how to use a gripper to pick up and place workpieces. You will also learn how to build a repeat loop with a Z offset to stack products on top of each other.\n\n> [!SAFETY] Inspect the workspace before you start. Make sure no objects block the robot and keep your fingers well away from the gripper fingers and pinch points while the cobot is running. Always test new programs at low speed with a hand near the emergency stop.\n\n"
+      }
+    ],
+    "worked_example": [
+      {
+        "score": 4.6,
+        "t": "2026-12-01T10:17:54.614Z",
+        "text": "# Week 1: Safe Startup, Jogging, and Hand Guiding\n\nObjective: Safely start up the cobot [collaborative robot, an industrial robot arm built to work closely with humans], jog [move in small controlled steps] individual joints (J1 to J6), move along Cartesian axes [X, Y, and Z directions], and use hand guiding to save waypoints [recorded positions in space].\n\nHardware: Doosan M1013 cobot, Dr. Dart teach pendant [handheld control screen], OnRobot two-finger gripper.\nPPE [Personal Protective Equipment]: Safety shoes, safety glasses, no loose clothing, long hair tied back.\n\n> [!SAFETY] Pre-flight safety check: Inspect the workspace [shared floor and table area] for loose objects, verify that the emergency stop [red button that cuts motor power immediately] is fully functional, and ensure that the virtual safety zone [software walls around the workspace] named \"Werkruimte\" is active.\n\n---\n\n## Part 1: Safe Startup and Control\n\n### Step 1: Visual workspace inspection\nWalk around the cobot cell. Check that no tools, cables, or objects block the arm.\n- Action: Look around the base and reach of the Doosan M1013.\n- Check: The floor and table are completely clear.\n- Common mistake: Skipping the visual check and leaving a coffee cup or wrench in the path of joint J1.\n\n### Step 2: Power on the controller\nTurn on the main power switch on the controller box [computational brain and power enclosure].\n- Action: Turn the rotary switch to the ON position.\n- Check: The Dr. Dart teach pendant screen lights up and boots completely.\n- Common mistake: Trying to activate motor power before the software has fully loaded.\n\n### Step 3: Release the emergency stop\n- Action: Twist the red emergency stop button clockwise until it pops out.\n- Check: The physical button is fully released and no immediate "
+      }
+    ],
+    "troubleshooting": [
+      {
+        "score": 4.4,
+        "t": "2026-12-01T10:40:04.226Z",
+        "text": "# Troubleshooting Challenge: Stalled Pick and Place Cycle\n\n## Objective\nFind and fix the cause of a stopped robot program using systematic troubleshooting.\n\n## Introduction\nDuring a routine pick-and-place task, the robot arm stops midway between the pick location and the place location. The program is paused, and the controller shows an error message. Your task is to investigate the issue, find the root cause, fix the problem safely, and get the process running again.\n\n> [!SAFETY] Always inspect the workspace visually and verify that no person is trapped or in danger before you touch the robot or clear any error messages. Test the emergency stop before engaging motor power.\n\n## Diagnostic Sources\nTo solve this challenge, use the following diagnostic tools on your control interface:\n- Fault log on the teach pendant\n- Live I/O monitor\n- Program execution status (current line of code)\n\n[VERIFIED_ASSET: teach_pendant_fault_log | Caption: Example of error message and fault log view on the teach pendant]\n\n## The Four-Stage Investigation\n\n### Step 1: Formulate a Hypothesis\nLook at the symptom. The robot stopped during movement. Write down your first idea of what might be wrong based on the error message and the current program line.\nNoteer: ______\n\n### Step 2: Record Measurements and Log Data\nCheck the live I/O monitor and fault log. Write down what signals are currently active or missing. Note any specific error codes.\nNoteer: ______\n\n### Step 3: Document the Targeted Recovery Action\nDescribe the exact step you will take to remove the root cause and restore normal operation.\nNoteer: ______\n\n### Step 4: Prevention Reflection\nWrite down one programming or setup change you can make to prevent this specific fault from happening again in future tasks.\nNoteer: ______\n\n"
+      }
+    ],
+    "practice_exam": [
+      {
+        "score": 4.4,
+        "t": "2026-12-01T10:41:50.360Z",
+        "text": "# Practice Exam Cobot Basics Week 6\n\nStudent Name: ______  \nStudent ID: ______  \nDate: ______  \nExaminer: ______  \nTime allowed: 60 minutes  \nTotal points available: 30 points  \nFinal verdict: Pass / Fail (Score: ____ / 30)  \n\n---\n\n## Instructions\n\nRead each question carefully. Write your answers in the spaces provided. This practice exam covers theory, troubleshooting, and a mini practical case. Safety rules apply at all times. If you bypass safety rules, you fail immediately.\n\n---\n\n## Part 1: Theory Questions (Domains 1 to 6)\n\n1. What is the main difference between a traditional industrial robot and a cobot regarding safety fences?  \n*Points: 2*  \nWrite: __________________________________________________________________  \n________________________________________________________________________  \n\n2. Name the physical safety feature that immediately cuts drive power and halts all robot motion.  \n*Points: 2*  \nWrite: __________________________________________________________________  \n\n3. Which joint on a six-axis cobot rotates the entire arm left or right around the vertical axis at the base?  \n*Points: 2*  \nWrite: __________________________________________________________________  \n\n4. Which motion command forces the TCP along an exact straight line in three-dimensional space?  \n*Points: 2*  \nWrite: __________________________________________________________________  \n\n5. What does blending prevent at an intermediate waypoint?  \n*Points: 2*  \nWrite: __________________________________________________________________  \n\n6. Name two causes of an automatic Protective Stop on a cobot.  \n*Points: 2*  \nWrite: __________________________________________________________________  \n________________________________________________________________________  \n\n7. What voltage level is"
+      }
+    ]
+  }
+}

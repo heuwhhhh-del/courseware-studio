@@ -1,0 +1,37 @@
+# Render blueprint: one free web service. Keys are filled in on Render, never stored in this repo.
+services:
+  - type: web
+    name: courseware-studio
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: "22"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MISTRAL_API_KEY
+        sync: false
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: GLM_API_KEY
+        sync: false
+      - key: MISTRAL_MODEL
+        value: "mistral-medium-latest"
+      - key: CLAUDE_MODEL
+        value: "claude-sonnet-5-5"
+      - key: QWEN_MODEL
+        value: "qwen4-max"
+      - key: QWEN_BASE_URL
+        value: "https://ap-southeast-1.maas.qwencloudapi.com/compatible-mode/v1"
+      - key: GLM_BASE_URL
+        value: "https://api.z.ai/api/paas/v4"
+      - key: FALLBACK_ORDER
+        value: "gemini,mistral,deepseek,glm"
+      - key: COOLDOWN_SECONDS
+        value: "90"

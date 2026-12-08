@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-08T10:13:46.485Z",
+  "providers": {
+    "gemini": {
+      "text": "gemini-4-argon",
+      "image": "gemini-3.1-flash-image",
+      "count": 49,
+      "changed": "",
+      "note": ""
+    },
+    "openai": {
+      "note": "no key"
+    },
+    "mistral": {
+      "text": "mistral-medium-latest",
+      "image": "",
+      "count": 63,
+      "changed": "",
+      "note": ""
+    },
+    "glm": {
+      "text": "glm-5.4",
+      "image": "",
+      "count": 13,
+      "changed": "",
+      "note": ""
+    },
+    "deepseek": {
+      "text": "deepseek-v4-pro",
+      "image": "",
+      "count": 2,
+      "changed": "",
+      "note": ""
+    }
+  }
+}

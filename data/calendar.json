@@ -1,0 +1,82 @@
+{
+  "start": "2027-02-01",
+  "events": [
+    {
+      "id": "dcf57ca2f1",
+      "date": "2027-02-01",
+      "title": "Week 1: Working safely, switching on and off, moving by hand",
+      "kind": "lesson",
+      "week": 1,
+      "notes": "Works safely: workspace check, emergency stop, startup and shutdown · Moves the cobot per joint (J1-J6) and along X, Y and Z"
+    },
+    {
+      "id": "fb7a6165b8",
+      "date": "2027-02-08",
+      "title": "Week 2: Positions and motion: Move Joint, Move Line, Move Circle",
+      "kind": "lesson",
+      "week": 2,
+      "notes": "Chooses the right motion (Move Joint, Move Line, Move Circle) · Builds a movement track with waypoints and blending · Sets and checks the TCP and changes tool orientation (Rx, Ry, Rz)"
+    },
+    {
+      "id": "3e9a17d23b",
+      "date": "2027-02-15",
+      "title": "Week 3: Gripping: pick and place, loops, stacking",
+      "kind": "lesson",
+      "week": 3,
+      "notes": "Runs a pick-and-place cycle with approach and retreat points · Uses a loop and a Z offset to stack"
+    },
+    {
+      "id": "247bbc206d",
+      "date": "2027-02-22",
+      "title": "Week 4: Patterns and frames: crate filling, palletizing, Base/Tool/User frame",
+      "kind": "lesson",
+      "week": 4,
+      "notes": "Fills a crate in rows and columns (X/Y) and palletizes in layers · Explains when to use the Base, Tool or User frame"
+    },
+    {
+      "id": "367c34ce8d",
+      "date": "2027-03-01",
+      "title": "Week 5: Inputs and outputs: buttons, sensors, lamp, if/else",
+      "kind": "lesson",
+      "week": 5,
+      "notes": "Starts and pauses a task with a push button (Input + If) · Switches an output and waits for a sensor signal (Wait) · Builds a tidy program with subroutines and clear names"
+    },
+    {
+      "id": "79e67e1fa6",
+      "date": "2027-03-08",
+      "title": "Week 6: Troubleshooting, integration and practice exam",
+      "kind": "lesson",
+      "week": 6,
+      "notes": "Finds and fixes a fault step by step · Tends a machine with handshaking · Practises the exam format"
+    },
+    {
+      "id": "197c0c9bc6",
+      "date": "2027-03-15",
+      "title": "Week 7: Exam (240 minutes)",
+      "kind": "lesson",
+      "week": 7,
+      "notes": "Shows all final qualifications at NLQF 3 (or 4)"
+    },
+    {
+      "id": "5830259ad0",
+      "date": "2026-11-27",
+      "title": "Midterm upload (17:00)",
+      "kind": "deadline",
+      "notes": "Project deliverables upload"
+    },
+    {
+      "id": "f2e314a620",
+      "date": "2026-12-02",
+      "title": "Midterm presentation",
+      "kind": "deadline",
+      "notes": ""
+    },
+    {
+      "id": "cd3c0cb7de",
+      "date": "2027-01-19",
+      "title": "Individual assignment (IA) due",
+      "kind": "deadline",
+      "notes": ""
+    }
+  ]
+}
